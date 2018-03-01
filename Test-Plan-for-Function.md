@@ -20,3 +20,4 @@
 * Can deploy when deploymentType is set to `ftp`
 * Can update application settings through the `<appSettings>` configuration
 * Can create a function app if the name of the function app not exist on Azure, the properties of the created function app should be same as the configuration in the pom. [More details here](https://github.com/Microsoft/azure-maven-plugins/tree/master/azure-functions-maven-plugin#configurations)
+* After deployment, the function should be triggerred successfully.
