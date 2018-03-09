@@ -13,10 +13,11 @@
   * Can update Application settings
   * Can access Web App Url
 * Can deploy to Web App on Linux with private DockerHub container image
- > Note: How to set up docker auth in Maven settings: https://stackoverflow.com/a/39924695/6756246
   * Can create Web App if it not exists
   * Can update Application settings
   * Can access Web App Url
+> Note: How to set up docker auth in Maven settings: https://stackoverflow.com/a/39924695/6756246
+
 * Can deploy to Web App on Linux with docker container image in private container registry
   * Can create Web App if it not exists
   * Can update Application settings
