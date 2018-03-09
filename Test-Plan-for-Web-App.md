@@ -5,7 +5,19 @@
 ## azure-webapp:deploy
  > Note: Usage can be found at: https://github.com/Microsoft/azure-maven-plugins/blob/master/docs/web-app-samples.md 
 * Can deploy to Web App on windows
+  * Can create Web App if it not exists
+  * Can update Application settings
+  * Can access Web App Url
 * Can deploy to Web App on Linux with public DockerHub container image
+  * Can create Web App if it not exists
+  * Can update Application settings
+  * Can access Web App Url
 * Can deploy to Web App on Linux with private DockerHub container image
  > Note: How to set up docker auth in Maven settings: https://stackoverflow.com/a/39924695/6756246
+  * Can create Web App if it not exists
+  * Can update Application settings
+  * Can access Web App Url
 * Can deploy to Web App on Linux with docker container image in private container registry
+  * Can create Web App if it not exists
+  * Can update Application settings
+  * Can access Web App Url
