@@ -8,6 +8,10 @@
   * Can create Web App if it not exists
   * Can update Application settings
   * Can access Web App Url
+* Can deploy to Web App on Linux
+  * Can create Web App if it not exists
+  * Can update Application settings
+  * Can access Web App Url
 * Can deploy to Web App on Linux with public DockerHub container image
   * Can create Web App if it not exists
   * Can update Application settings
