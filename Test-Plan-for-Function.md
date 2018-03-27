@@ -13,7 +13,6 @@
 
 ## azure-functions:run
 * Can run function host locally.
-* Can run single function using `-Dfunctions.target=***` property
 
 ## azure-functions:deploy
 * Can deploy when deploymentType is set to `msdeploy`
