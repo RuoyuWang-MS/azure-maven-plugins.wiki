@@ -26,3 +26,5 @@
   * Can create Web App if it not exists
   * Can update Application settings
   * Can access Web App Url
+
+* Can deploy Web App to existing App Service Plan. [Example](https://github.com/Microsoft/azure-maven-plugins/blob/cs/readme/docs/web-app-samples.md#existing-app-service-plan)
