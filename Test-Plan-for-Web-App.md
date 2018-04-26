@@ -7,10 +7,20 @@
 * Can deploy to Web App on windows
   * Can create Web App if it not exists
   * Can update Application settings
+  * Can deploy through `ftp` deployment type
+  * Can deploy through `war` deployment type
+    * Can deploy to ROOT
+    * Can deploy to other context path
+    * Can specify the war file location
   * Can access Web App Url
 * Can deploy to Web App on Linux
   * Can create Web App if it not exists
   * Can update Application settings
+  * Can deploy through `ftp` deployment type
+  * Can deploy through `war` deployment type
+    * Can deploy to ROOT
+    * Can deploy to other context path
+    * Can specify the war file location
   * Can access Web App Url
 * Can deploy to Web App on Linux with public DockerHub container image
   * Can create Web App if it not exists
