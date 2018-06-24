@@ -1,4 +1,5 @@
 ## Prerequisites:
+* Install the newest code into local Maven repo - the newest code is in `develop` branch
 * Prepare a webapp maven project
 * change the maven plugin version to the newest one.
 
@@ -23,7 +24,7 @@
       * Can deploy to other context path
       * Can specify the war file location
   * For `jre8` runtime:
-    * Can deploy through `ftp` deployment type
+    * Can deploy through `ftp` deployment type. [Example](https://github.com/Microsoft/azure-maven-plugins/blob/develop/docs/web-app-samples.md#web-app-on-linux-jre8)
   * Can access Web App Url
 * Can deploy to Web App on Linux with public DockerHub container image
   * Can create Web App if it not exists
