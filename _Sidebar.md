@@ -3,7 +3,7 @@
 * Usage
   * [Web App on Windows](https://github.com/Microsoft/azure-maven-plugins/wiki/Web-App-on-Windows)
   * Web App on Linux
-    * [Tomcat with JRE 8](https://github.com/Microsoft/azure-maven-plugins/wiki/Web-App-on-Linux---Tomcat)
+    * [Tomcat with JRE 8](https://github.com/Microsoft/azure-maven-plugins/wiki/Web-App-on-Linux-with-Java-8,-Tomcat-and-WAR-deployment)
     * [JRE 8](https://github.com/Microsoft/azure-maven-plugins/wiki/Web-App-on-Linux---JRE-8)
   * Web App for Containers
     * [Public Docker Hub](https://github.com/Microsoft/azure-maven-plugins/wiki/Web-App-for-Containers-with-public-Docker-Hub-container-image)
