@@ -4,6 +4,6 @@
   * [Web App on Windows]()
   * [Web App on Linux]()
   * [Web App for Containers]()
-* [Test Plan] - (https://github.com/Microsoft/azure-maven-plugins/wiki/Test-Plan)
+* [Test Plan](https://github.com/Microsoft/azure-maven-plugins/wiki/Test-Plan)
   * [Azure Functions Test Plan](https://github.com/Microsoft/azure-maven-plugins/wiki/Test-Plan-for-Function)
   * [Azure App Service Test Plan](https://github.com/Microsoft/azure-maven-plugins/wiki/Test-Plan-for-Web-App)
