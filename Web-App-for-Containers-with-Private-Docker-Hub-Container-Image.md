@@ -51,4 +51,4 @@ The following configuration is applicable for below scenario:
    </project>
    ```
 
-> Note: Here is a example about how to set up docker authentication in Maven settings: https://stackoverflow.com/a/39924695/6756246
+> Note: Here is a [example](https://stackoverflow.com/a/39924695/6756246) about how to set up docker authentication in Maven settings.
