@@ -1,5 +1,3 @@
-## Web App on Windows with Java 8, Tomcat and WAR deployment
-
 The following configuration is applicable for below scenario:
 - Referencing `<serverId>` in Maven's `settings.xml` to authenticate with Azure
 - Web App on Windows
