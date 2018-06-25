@@ -1,4 +1,3 @@
-## Web App (on Linux) with Java 8 and FTP deployment
 The following configuration is applicable for below scenario:
 - Referencing `<serverId>` in Maven's `settings.xml` to authenticate with Azure
 - Web App on Linux
