@@ -6,7 +6,7 @@
     * [Tomcat with JRE 8](https://github.com/Microsoft/azure-maven-plugins/wiki/Web-App-on-Linux-with-Java-8,-Tomcat-and-WAR-Deployment)
     * [JRE 8](https://github.com/Microsoft/azure-maven-plugins/wiki/Web-App-on-Linux-with-Java-8-and-FTP-Deployment)
   * Web App for Containers
-    * [Public Docker Hub](https://github.com/Microsoft/azure-maven-plugins/wiki/Web-App-for-Containers-with-public-Docker-Hub-container-image)
+    * [Public Docker Hub](https://github.com/Microsoft/azure-maven-plugins/wiki/Web-App-for-Containers-with-Public-Docker-Hub-Container-Image)
     * [Private Docker Hub](https://github.com/Microsoft/azure-maven-plugins/wiki/Web-App-for-Containers-with-Private-Docker-Hub-Container-Image)
     * [Private Container Registry](https://github.com/Microsoft/azure-maven-plugins/wiki/Web-App-for-Containers-with-Docker-Container-Image-in-Private-Container-Registry)
   * [Deploy to Existing App Service Plan](https://github.com/Microsoft/azure-maven-plugins/wiki/Deploy-to-Existing-App-Service-Plan)
