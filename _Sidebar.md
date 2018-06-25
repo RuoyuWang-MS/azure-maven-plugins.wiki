@@ -1,6 +1,6 @@
 * [Home](https://github.com/Microsoft/azure-maven-plugins/wiki)
 * Installation
-* Usage
+* [Usages](https://github.com/Microsoft/azure-maven-plugins/wiki/Usages)
   * [Web App on Windows](https://github.com/Microsoft/azure-maven-plugins/wiki/Web-App-on-Windows-with-Java-8,-Tomcat-and-WAR-deployment)
   * Web App on Linux
     * [Tomcat with JRE 8](https://github.com/Microsoft/azure-maven-plugins/wiki/Web-App-on-Linux-with-Java-8,-Tomcat-and-WAR-deployment)
