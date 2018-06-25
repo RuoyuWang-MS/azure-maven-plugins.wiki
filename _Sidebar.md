@@ -1,7 +1,7 @@
 * [Home](https://github.com/Microsoft/azure-maven-plugins/wiki)
 * Installation - TBD
 * [Usage] - TBD
-  * [Web App on Windows]()
+  * [Web App on Windows](https://github.com/Microsoft/azure-maven-plugins/wiki/Web-App-on-Windows)
   * [Web App on Linux]()
   * [Web App for Containers]()
 * [Test Plan](https://github.com/Microsoft/azure-maven-plugins/wiki/Test-Plan)
