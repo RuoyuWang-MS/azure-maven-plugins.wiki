@@ -4,6 +4,7 @@ The following configuration is applicable for below scenario:
 - Web App on Linux
 - Using Java 8 and Tomcat 8.5
 - Using WAR to deploy **WAR** file to ROOT: `/` in your Web App server
+  > Note: Currently the **Linux** Web App with Tomcat runtime only supports deploy to ROOT. If you specify <path> in the plugin configurations, it will not take effect.
 - Add Application Settings to your Web App
 
    ```xml
@@ -51,4 +52,3 @@ The following configuration is applicable for below scenario:
       </build>
    </project>
    ```
-> Note: Currently the **Linux** Web App with Tomcat runtime only supports deploy to ROOT. If you specify <path> in the plugin configurations, it will not take effect.
