@@ -1,4 +1,3 @@
-## Web App for Containers with public Docker Hub container image
 The following configuration is applicable for below scenario:
 - Referencing `${azure.auth.filePath}` in Maven's `settings.xml` to authenticate with Azure
 - Web App for Containers
