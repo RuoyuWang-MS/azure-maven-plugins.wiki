@@ -1,6 +1,6 @@
 * [Home](https://github.com/Microsoft/azure-maven-plugins/wiki)
 * [Installation](https://github.com/Microsoft/azure-maven-plugins/wiki/Installation)
-* [Usages](https://github.com/Microsoft/azure-maven-plugins/wiki/Usages)
+* [Usages of Maven Plugin for Azure App Service](https://github.com/Microsoft/azure-maven-plugins/wiki/Usages-of-Maven-Plugin-for-Azure-App-Service)
   * [Web App on Windows](https://github.com/Microsoft/azure-maven-plugins/wiki/Web-App-on-Windows-with-Java-8,-Tomcat-and-WAR-Deployment)
   * Web App on Linux
     * [Tomcat with JRE 8](https://github.com/Microsoft/azure-maven-plugins/wiki/Web-App-on-Linux-with-Java-8,-Tomcat-and-WAR-Deployment)
