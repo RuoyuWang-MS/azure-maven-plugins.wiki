@@ -11,6 +11,11 @@
 * Can add Blob Trigger function
 * Can add Queue Trigger function
 * Can add Timer Trigger function
+* Can add Event Grid Trigger function
+* Can add Event Hub Trigger function
+* Can add Cosmos DB Trigger function
+* Can add Service Bus Queue Trigger function
+* Can add Service Bus Topic Trigger function
 
 ## azure-functions:run
 * Can run function host locally.
@@ -22,4 +27,4 @@
 * Can create a function app if the name of the function app not exist on Azure, the properties of the created function app should be same as the configuration in the pom. [More details here](https://github.com/Microsoft/azure-maven-plugins/tree/master/azure-functions-maven-plugin#configurations)
 * After deployment, the function should be triggerred successfully.
 
-## The e2e experience is fine using the sample project
+## The e2e experience is fine using the [sample project](https://github.com/jdneo/Azure-Functions-Java-Samples)
