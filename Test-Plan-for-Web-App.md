@@ -72,13 +72,11 @@
 
 #### Can deploy to Web App on Linux with public DockerHub container image
   * Can create Web App if it does not exist
-  * Can report error if target Web App is not Linux Web App
   * Can update application settings
   * Can access Web App Url
 
 #### Can deploy to Deployment Slot on Linux with public DockerHub container image
   * Can report error if Web App does not exist
-  * Can report error if target Web App is not Linux Web App
   * Can create Deployment Slot if it not exist
     * Can create new Deployment Slot without any configuration when `configurationSource` set to `new`
     * Can create new Deployment Slot and copy parent web app configuration when `configurationSource` set to `new`
@@ -94,7 +92,6 @@
 
 #### Can deploy to Deployment Slot on Linux with private DockerHub container image
   * Can report error if Web App does not exist
-  * Can report error if target Web App is not Linux Web App
   * Can create Deployment Slot if it does not exist
     * Can create new Deployment Slot without any configuration when `configurationSource` set to `new`
     * Can create new Deployment Slot and copy parent web app configuration when `configurationSource` set to `new`
@@ -107,13 +104,11 @@
 
 #### Can deploy to Web App on Linux with docker container image in private container registry
   * Can create Web App if it does not exist
-  * Can report error if target Web App is not Linux Web App
   * Can update Application settings
   * Can access Web App Url
 
 #### Can deploy to Deployment Slot on Linux with docker container image in private container registry
   * Can create Deployment Slot if it does not exist
-  * Can report error if target Web App is not Linux Web App
   * Can update application settings
   * Can access deployment Slot url
 
