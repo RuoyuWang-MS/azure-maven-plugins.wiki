@@ -1,1 +1,0 @@
-The content of this section is about the test plan for the Maven plugins. Each test plan contains some manual steps for testing. If you are a developer, you can just skip this section.
