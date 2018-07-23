@@ -1,7 +1,15 @@
 ## Prerequisites:
-* You can generate a scaffolding through the Azure Functions Maven Archetype
-  * `mvn archetype:generate -DarchetypeGroupId=com.microsoft.azure -DarchetypeArtifactId=azure-functions-archetype`
-* checkout to `develop` branch and run `mvn clean install`
+* [Generate a Azure Functions archetype](https://github.com/Microsoft/azure-maven-archetypes/wiki/Function-Archetype-Test-Plan)
+* Add following in pom.xml to get the latest azure-function-maven plugin
+```xml
+<pluginRepositories>
+    <pluginRepository>
+        <id>commicrosoftazure-{id}</id>
+        <name>commicrosoftazure-{id}</name>
+        <url>https://oss.sonatype.org/content/repositories/commicrosoftazure-{id}/</url>
+    </pluginRepository>
+</pluginRepositories>
+```
 
 ## azure-functions:package
 * Can generate the function files including jar and function.json for each function
