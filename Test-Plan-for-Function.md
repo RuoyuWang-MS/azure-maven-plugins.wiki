@@ -27,6 +27,7 @@
 
 ## azure-functions:run
 * Can run function host locally.
+* Can run function host locally in debug mode.
 
 ## azure-functions:deploy
 * Can deploy when deploymentType is set to `msdeploy`
