@@ -17,6 +17,14 @@
     * Can specify the war file location
   * Can access Web App Url
 
+#### Can Auto detect deployment type
+  * Can deploy through `jar` deployment type when set <deploymentType> AUTO and set <packaging>jar</packaging>
+  * Can deploy through `war` deployment type when set <deploymentType> AUTO and set <packaging>war</packaging>
+  * Can deploy through `jar` deployment type when no setting <deploymentType> and set <packaging>jar</packaging>
+  * Can deploy through `war` deployment type when no setting <deploymentType> and set <packaging>war</packaging>
+  * Can skip deploy when <dedploymentType> set to NONE
+  * Can skip deploy when both <deploymentType> and <packing> are not set
+
 #### Can deploy to Deployment Slot on Windows
   * Can report error if Web App does not exist
   * Can create Deployment Slot if it does not exist
