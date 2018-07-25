@@ -2,6 +2,16 @@
 * Install the newest code into local Maven repo - the newest code is in `develop` branch
 * Prepare a webapp maven project
 * change the maven plugin version to the newest one.
+* Add following to pom.xml, the id will be ready when stage bits ready
+```
+<pluginRepositories>
+    <pluginRepository>
+        <id>{id}</id>
+        <name>{id}</name>
+        <url>https://oss.sonatype.org/content/repositories/{id}/</url>
+    </pluginRepository>
+</pluginRepositories>
+```
 
 ## azure-webapp:deploy
  > Note: Usage can be found at: https://github.com/Microsoft/azure-maven-plugins/blob/master/docs/web-app-samples.md 
