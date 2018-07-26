@@ -51,6 +51,7 @@
     * Can deploy to other context path
     * Can specify the war file location
   * Can access Deployment Slot Url
+    * If the dedployment slot is created without any configuration, even java runtime, the url is not accessible if we deploy jar/war file to it
 
 #### Can deploy to Web App on Linux
   * Can create Web App if it does not exist
