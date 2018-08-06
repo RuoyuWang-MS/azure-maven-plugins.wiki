@@ -21,6 +21,7 @@
   * Can update application settings
   * Can deploy through `ftp` deployment type
   * Can deploy through `jar` deployment type
+  * Can deploy through `zip` deployment type
   * Can deploy through `war` deployment type
     * Can deploy to ROOT
     * Can deploy to other context path
@@ -31,8 +32,7 @@
   * Can deploy through `jar` deployment type when set <deploymentType> AUTO and set <packaging>jar</packaging>
   * Can deploy through `war` deployment type when set <deploymentType> AUTO and set <packaging>war</packaging>
   * Can deploy through `jar` deployment type when no setting <deploymentType> and set <packaging>jar</packaging>
-  * Can deploy through `war` deployment type when no setting <deploymentType> and set <packaging>war</packaging>
-  * Can skip deploy when <dedploymentType> set to NONE
+  * Can skip deploy when <deploymentType> set to NONE
   * Can deploy through `jar` deployment type when both <deploymentType> and <packing> are not set
 
 #### Can deploy to Deployment Slot on Windows
@@ -46,6 +46,7 @@
   * Can update Web App application settings
   * Can deploy through `ftp` deployment type
   * Can deploy through `jar` deployment type
+  * Can deploy through `zip` deployment type
   * Can deploy through `war` deployment type
     * Can deploy to ROOT
     * Can deploy to other context path
@@ -58,6 +59,7 @@
   * Can update application settings
   * For `tomcat` runtime:
     * Can deploy through `ftp` deployment type
+    * Can deploy through `zip` deployment type
     * Can deploy through `war` deployment type
       * Can deploy to ROOT
       * Can deploy to other context path
