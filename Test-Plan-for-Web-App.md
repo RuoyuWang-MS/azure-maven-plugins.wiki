@@ -65,6 +65,7 @@
       * Can deploy to other context path
       * Can specify the war file location
   * For `jre8` runtime:
+    * Can deploy through `zip` deployment type
     * Can deploy through `ftp` deployment type. [Example](https://github.com/Microsoft/azure-maven-plugins/blob/develop/docs/web-app-samples.md#web-app-on-linux-jre8)
   * Can access Web App Url
 
@@ -79,11 +80,13 @@
   * Can update Web App application settings
   * For `tomcat` runtime:
     * Can deploy through `ftp` deployment type
+    * Can deploy through `zip` deployment type
     * Can deploy through `war` deployment type
       * Can deploy to ROOT
       * Can deploy to other context path
       * Can specify the war file location
   * For `jre8` runtime:
+    * Can deploy through `zip` deployment type
     * Can deploy through `ftp` deployment type. [Example](https://github.com/Microsoft/azure-maven-plugins/blob/develop/docs/web-app-samples.md#web-app-on-linux-jre8)
   * Can access Deployment Slot Url
 
