@@ -28,6 +28,8 @@
 ## azure-functions:run
 * Can run function host locally.
 * Can run function host locally in debug mode.
+  * Debug arguments could be customized(debug port, suspend)
+ 
 
 ## azure-functions:deploy
 * Can deploy when deploymentType is set to:
