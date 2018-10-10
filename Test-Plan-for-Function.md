@@ -28,8 +28,8 @@
 ## azure-functions:run
 * Can run function host locally.
 * Can run function host locally in debug mode.
-  * Debug arguments could be customized(debug port, suspend)
- 
+  * Debug arguments like port and suspend could be customized, refer [here](https://github.com/Microsoft/azure-maven-plugins/blob/develop/azure-functions-maven-plugin/README.md#configurations) for more infos.
+  * Attach to function host and verify debugger could work well
 
 ## azure-functions:deploy
 * Can deploy when deploymentType is set to:
