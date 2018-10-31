@@ -63,4 +63,4 @@
 * Applications with upper cases in appname should be deployed successfully as well.
 * After deployment, the function should be triggerred successfully.
 
-## The e2e experience is fine using the [sample project](https://github.com/jdneo/Azure-Functions-Java-Samples)
+## The e2e experience is fine using the [sample project](https://github.com/Azure/azure-functions-java-worker/tree/dev/endtoendtests)
