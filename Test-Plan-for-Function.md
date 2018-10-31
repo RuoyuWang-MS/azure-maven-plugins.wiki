@@ -1,4 +1,6 @@
 ## Prerequisites:
+
+#### End Game
 * [Generate a Azure Functions archetype](https://github.com/Microsoft/azure-maven-archetypes/wiki/Function-Archetype-Test-Plan)
 * Add following in pom.xml to get the latest azure-function-maven plugin
 ```xml
@@ -10,7 +12,26 @@
     </pluginRepository>
 </pluginRepositories>
 ```
-
+#### Regression Test
+* [Generate a Azure Functions archetype](https://github.com/Microsoft/azure-maven-archetypes/wiki/Function-Archetype-Test-Plan)
+* Add following in pom.xml to get the latest azure-function-maven plugin
+```xml
+    <pluginRepositories>
+        <pluginRepository>
+            <id>maven.snapshots</id>
+            <name>Maven Central Snapshot Repository</name>
+            <url>https://oss.sonatype.org/content/repositories/snapshots/</url>
+            <releases>
+                <enabled>false</enabled>
+            </releases>
+            <snapshots>
+                <enabled>true</enabled>
+            </snapshots>
+        </pluginRepository>
+    </pluginRepositories>
+```
+> Regression test will use SNAPSHOT version, please set `<azure.functions.maven.plugin.version>TestVersion-SNAPSHOT</azure.functions.maven.plugin.version> in pom.
+`
 ## azure-functions:package
 * Can generate the function files including jar and function.json for each function
 
