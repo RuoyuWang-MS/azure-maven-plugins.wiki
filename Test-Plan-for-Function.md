@@ -45,6 +45,7 @@
 * Can add Cosmos DB Trigger function
 * Can add Service Bus Queue Trigger function
 * Can add Service Bus Topic Trigger function
+* Plugin will show prompt information and default value(for some attributes) when set function attribute, and valid the value(for some attributes) .
 
 ## azure-functions:run
 * Can run function host locally.
