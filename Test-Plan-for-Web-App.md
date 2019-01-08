@@ -151,5 +151,6 @@
 * Can update Application Setting(appName,resourcegroup,region,pricingTier)
 * Can update Runetime Setting (os,javaVersion,webContainer/runtimeStack)
 * Can update DeploymentSlot Setting (name,ConfigurationSource)
+* Default value will be the old value of same attribute
 * It should **not** update node which is not modified (Some attribute values ${property}, the attribute should not be modified if the value is not change)
 * Could deploy after update configuration
