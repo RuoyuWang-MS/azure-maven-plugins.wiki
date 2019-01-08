@@ -133,3 +133,23 @@
   * Can access Deployment Slot url
 
 #### Can deploy Web App to existing App Service Plan. [Example](https://github.com/Microsoft/azure-maven-plugins/blob/cs/readme/docs/web-app-samples.md#existing-app-service-plan)
+
+## azure-webapp:config
+
+### Can generate configuration
+* Can generate configuration when there is no configuration node in pom
+``` xml
+<plugin> 
+        <groupId>com.microsoft.azure</groupId>  
+        <artifactId>azure-webapp-maven-plugin</artifactId>  
+        <version>1.5.2-SNAPSHOT</version>  
+</plugin>
+```
+* Could deploy after generate configuration
+
+### Can update configuration
+* Can update Application Setting(appName,resourcegroup,region,pricingTier)
+* Can update Runetime Setting (os,javaVersion,webContainer/runtimeStack)
+* Can update DeploymentSlot Setting (name,ConfigurationSource)
+* It should **not** update node which is not modified (Some attribute values ${property}, the attribute should not be modified if the value is not change)
+* Could deploy after update configuration
