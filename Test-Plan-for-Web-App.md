@@ -153,6 +153,3 @@
 * Default value will be the old value of same attribute
 * It should **not** update node which is not modified (Some attribute values ${property}, the attribute should not be modified if the value is not change)
 * Could deploy after update configuration
-
-### Can convert configuration with V1 schema to V2 
-* Will ask user convert to v2 schema if the schema verison is v1 and do the convert job
