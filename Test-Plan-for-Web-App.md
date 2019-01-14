@@ -16,6 +16,8 @@
 ## azure-webapp:deploy
  > Note: Usage can be found at: https://github.com/Microsoft/azure-maven-plugins/blob/master/docs/web-app-samples.md 
 
+#### Can deploy in the [Azure Cloud Shell](https://docs.microsoft.com/en-us/azure/cloud-shell/overview)
+
 #### Can deploy to Web App on Windows
   * Can create Web App if it does not exist
   * Can update application settings
