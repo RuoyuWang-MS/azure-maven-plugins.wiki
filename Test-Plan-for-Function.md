@@ -54,6 +54,7 @@
   * Attach to function host and verify debugger could work well
 
 ## azure-functions:deploy
+* Can deploy in the [Azure Cloud Shell](https://docs.microsoft.com/en-us/azure/cloud-shell/overview)
 * Can deploy when deploymentType is set to:
   * `zip` (this is the default type)
   * `msdeploy`
