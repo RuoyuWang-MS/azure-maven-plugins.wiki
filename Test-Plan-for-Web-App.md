@@ -18,7 +18,16 @@
 
 #### Can deploy in the [Azure Cloud Shell](https://docs.microsoft.com/en-us/azure/cloud-shell/overview)
   * Generate a Web App project in the Cloud Shell
-  * Update the plugin version to the one we want to test with
+     * Generate an empty webapp project through archetype `mvn archetype:generate -DarchetypeGroupId=org.apache.maven.archetypes -DarchetypeArtifactId=maven-archetype-webapp -DarchetypeVersion=1.4
+`
+     * Add webapp maven plugin dependency to pom.xml [Example](https://github.com/Microsoft/azure-maven-plugins/wiki/Test-Plan-for-Web-App/_edit#prerequisites)
+     * Add PluginRepositories Infos to pom.xml [Example](https://github.com/Microsoft/azure-maven-plugins/wiki/Test-Plan-for-Web-App#can-generate-configuration)
+     * Generate configurations by `mvn azure-webapp:config`
+     * Test as an normal webapp project
+     
+> You may use the editor in cloudshell to edit pom file.
+
+![](https://github.com/Microsoft/azure-maven-plugins/blob/testplan/images/OpenEditorOfCloudShell.png)
 
 #### Can deploy to Web App on Windows
   * Can create Web App if it does not exist
