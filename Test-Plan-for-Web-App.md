@@ -17,6 +17,8 @@
  > Note: Usage can be found at: https://github.com/Microsoft/azure-maven-plugins/blob/master/docs/web-app-samples.md 
 
 #### Can deploy in the [Azure Cloud Shell](https://docs.microsoft.com/en-us/azure/cloud-shell/overview)
+  * Generate a Web App project in the Cloud Shell
+  * Update the plugin version to the one we want to test with
 
 #### Can deploy to Web App on Windows
   * Can create Web App if it does not exist
