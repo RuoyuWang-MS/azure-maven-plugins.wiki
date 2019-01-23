@@ -20,7 +20,7 @@
   * Generate a Web App project in the Cloud Shell
      * Generate an empty webapp project through archetype `mvn archetype:generate -DarchetypeGroupId=org.apache.maven.archetypes -DarchetypeArtifactId=maven-archetype-webapp -DarchetypeVersion=1.4
 `
-     * Add webapp maven plugin dependency to pom.xml [Example](https://github.com/Microsoft/azure-maven-plugins/wiki/Test-Plan-for-Web-App/_edit#prerequisites)
+     * Add webapp maven plugin dependency to pom.xml [Example](https://github.com/Microsoft/azure-maven-plugins/wiki/Test-Plan-for-Web-App#prerequisites)
      * Add PluginRepositories Infos to pom.xml [Example](https://github.com/Microsoft/azure-maven-plugins/wiki/Test-Plan-for-Web-App#can-generate-configuration)
      * Generate configurations by `mvn azure-webapp:config`
      * Test as an normal webapp project
