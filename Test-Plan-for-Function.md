@@ -55,6 +55,8 @@
 
 ## azure-functions:deploy
 * Can deploy in the [Azure Cloud Shell](https://docs.microsoft.com/en-us/azure/cloud-shell/overview)
+  * Generate a function project in the Cloud Shell
+  * Update the plugin version to the one we want to test with
 * Can deploy when deploymentType is set to:
   * `zip` (this is the default type)
   * `msdeploy`
