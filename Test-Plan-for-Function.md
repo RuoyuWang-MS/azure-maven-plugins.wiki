@@ -68,3 +68,28 @@
 * After deployment, the function should be triggerred successfully.
 
 ## The e2e experience is fine using the [sample project](https://github.com/Azure/azure-functions-java-worker/tree/dev/endtoendtests)
+
+## `@CustomBinding` Support
+- Update Java worker
+  - Pull latest code in `develop` branch from https://github.com/Azure/azure-functions-java-worker 
+  - Run mvnBuildSkipTests.bat 
+  - Copy azure-functions-java-worker-<version>-SNAPSHOT.jar package under target folder to replace %UserProfile%\AppData\Roaming\npm\node_modules\azure-functions-core-tools\bin\workers\java, remove version suffix and make name as azure-functions-java-worker.jar 
+
+- Clone the sample repo
+  - https://github.com/JialinXin/azure-functions-signalrservice-extension/tree/javasample 
+  - Make sure you are using branch: `javasample`
+
+- Setup project
+  - Navigate to sub folder: `samples/simple-chat/java`
+  - Copy `local.settings.sample.json` and rename to `local.settings.json`:
+    - Update `AzureSignalRConnectionString` with keys from azure portal
+    - Update `CORS` with value "*" in order to visit from local
+    - Run `mvn clean package azure-functions:run`
+
+- Verify
+  - Navigate to sub folder: `samples/simple-chat/content/`
+  - Open `index.html` in browser
+  - Keep the base url as `http://localhost:7071` which is the function running, `click OK`
+  - Input any value for username, click OK 
+  - Verify no exception pop up, or verify F12 that all requests are good 
+  - Type some message and send, verify it shows up in the page 
