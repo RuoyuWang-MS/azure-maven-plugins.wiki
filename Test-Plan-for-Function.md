@@ -89,7 +89,7 @@
 - Verify
   - Navigate to sub folder: `samples/simple-chat/content/`
   - Open `index.html` in browser
-  - Keep the base url as `http://localhost:7071` which is the function running, `click OK`
+  - Keep the base url as `http://localhost:7071` which is the function running, click `OK`
   - Input any value for username, click OK 
   - Verify no exception pop up, or verify F12 that all requests are good 
   - Type some message and send, verify it shows up in the page 
