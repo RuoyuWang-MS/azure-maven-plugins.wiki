@@ -66,6 +66,11 @@
 * Can deploy to an existing App Service Plan
 * Applications with upper cases in appname should be deployed successfully as well.
 * After deployment, the function should be triggerred successfully.
+* Can set server side java version to JDK1.8 when deploy
+* Can show server side java version information and reset the value if server side Java version is not set when deploy to an existing function app.
+> Please create function app with both old maven plugin(before 1.2.1) and new, and deploy to the two function apps again with new maven plugin. Plugin should prompt different info message in this test, for deploy to app created by new maven plugin, the message should be `Java version of function host : ${Java Version}`, for deploy to app created by old maven plugin, the message should be `Java version of function host is not initiated, set it to Java 8`.
+
+> Maven plugin will show warning message and reset the Java version when server side Java version doesn't meet the requirement of Azure Functions(Fow now function only support **Java 8**) , but now we can't set server side Java version in portal or maven plugin, will add new test later
 
 ## The e2e experience is fine using the [sample project](https://github.com/Azure/azure-functions-java-worker/tree/dev/endtoendtests)
 
