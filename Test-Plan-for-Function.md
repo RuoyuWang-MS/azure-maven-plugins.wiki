@@ -81,17 +81,16 @@
   - https://github.com/JialinXin/azure-functions-signalrservice-extension/tree/javasample 
   - Make sure you are using branch: `javasample`
 
-- Setup project
-  - Navigate to sub folder: `samples/simple-chat/java`
-  - Copy `local.settings.sample.json` and rename to `local.settings.json`:
-    - Update `AzureSignalRConnectionString` with keys from azure portal
-    - Update `CORS` with value "*" in order to visit from local
-    - Run `mvn clean package azure-functions:run`
+- Deploy to Cloud
+  - Run `mvn clean package azure-functions:deploy`
 
 - Verify
+  - Open the Function App in portal
+  - Add a new application setting: `AzureSignalRConnectionString`: `<your_connection_string>`
+  - In the platform features, go to `CORS`, remove all the entries, and add a new entry: `*`
   - Navigate to sub folder: `samples/simple-chat/content/`
   - Open `index.html` in browser
-  - Keep the base url as `http://localhost:7071` which is the function running, click `OK`
+  - Enter your function app url as the base url, click `OK`
   - Input any value for username, click OK 
   - Verify no exception pop up, or verify F12 that all requests are good 
   - Type some message and send, verify it shows up in the page 
