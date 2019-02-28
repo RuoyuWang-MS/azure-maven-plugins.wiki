@@ -75,10 +75,7 @@
 ## The e2e experience is fine using the [sample project](https://github.com/Azure/azure-functions-java-worker/tree/dev/endtoendtests)
 
 ## `@CustomBinding` Support
-- Update Java worker
-  - Pull latest code in `develop` branch from https://github.com/Azure/azure-functions-java-worker 
-  - Run mvnBuildSkipTests.bat 
-  - Copy azure-functions-java-worker-<version>-SNAPSHOT.jar package under target folder to replace %UserProfile%\AppData\Roaming\npm\node_modules\azure-functions-core-tools\bin\workers\java, remove version suffix and make name as azure-functions-java-worker.jar 
+- Make sure your local function-cli is the latest version
 
 - Clone the sample repo
   - https://github.com/JialinXin/azure-functions-signalrservice-extension/tree/javasample 
