@@ -78,8 +78,8 @@
 - Make sure your local function-cli is the latest version
 
 - Clone the sample repo
-  - https://github.com/JialinXin/azure-functions-signalrservice-extension/tree/javasample 
-  - Make sure you are using branch: `javasample`
+  - https://github.com/Azure/azure-functions-signalrservice-extension/tree/dev/samples/simple-chat/java 
+  - Make sure you are using branch: `dev`
 
 - Deploy to Cloud
   - Run `mvn clean package azure-functions:deploy`
