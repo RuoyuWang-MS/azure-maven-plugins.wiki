@@ -144,6 +144,11 @@
   * Can update Web App application settings
   * Can access Deployment Slot url
 
+#### Can auth with Azure CLI logged with Service Principal
+  1. Login Azure CLI with Service Principal
+  2. Test whether a project could be deployed to Azure.
+  3. Test whether a project could be deployed to deployment slots.
+
 #### Can deploy Web App to existing App Service Plan. [Example](https://github.com/Microsoft/azure-maven-plugins/blob/cs/readme/docs/web-app-samples.md#existing-app-service-plan)
 
 ## azure-webapp:config
