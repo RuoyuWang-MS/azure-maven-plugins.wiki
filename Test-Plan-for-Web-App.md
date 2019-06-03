@@ -149,13 +149,9 @@
 
 ## azure-webapp:config
 ### Can generate configuration
-* Can generate configuration when there is no configuration node in pom
-``` xml
-<plugin> 
-        <groupId>com.microsoft.azure</groupId>  
-        <artifactId>azure-webapp-maven-plugin</artifactId>  
-        <version>1.5.2-SNAPSHOT</version>  
-</plugin>
+* Can generate configuration with the following command
+```
+mvn com.microsoft.azure:azure-webapp-maven-plugin:1.6.1-SNAPSHOT:config
 ```
 * Could deploy after generate configuration
 
