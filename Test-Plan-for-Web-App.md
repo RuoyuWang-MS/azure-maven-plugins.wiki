@@ -133,3 +133,5 @@ All authentication methods can be found [here](https://github.com/microsoft/azur
 * Generate configurations by `mvn com.microsoft.azure:azure-webapp-maven-plugin:{test-version}:config`
 * Test as an normal webapp project
 > You may use the editor in cloudshell to edit pom file
+
+![](https://github.com/Microsoft/azure-maven-plugins/blob/testplan/images/OpenEditorOfCloudShell.png)
