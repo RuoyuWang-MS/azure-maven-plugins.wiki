@@ -1,6 +1,6 @@
 We removed `web.config` since `azure-webapp-maven-plugin:1.8.0`, and here is the new workaround to set JAVA_OPTS for Windows App Services
 
-1. Create new `startup.cmd` file in project folder with following command
+1. Create new `startup.cmd` file in project folder as below
 ```
 "%JAVA_HOME%\bin\java.exe" -noverify -Djava.net.preferIPv4Stack=true -Dserver.port=%HTTP_PLATFORM_PORT% %JAVA_OPTS% -jar "%_WEBAPP_DIR%\app.jar"
 ```
