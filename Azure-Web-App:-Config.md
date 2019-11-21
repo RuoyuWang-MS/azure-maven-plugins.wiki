@@ -1,3 +1,4 @@
+## `azure-webapp:config`
 -  A plugin goal providing a great experience for managing configurations of the project, it will add configurations for your App Service into your pom.xml or rewrite existing ones based on your input.
 -  The plugin goal will divide the configuration into 3 parts.
    1. Application
