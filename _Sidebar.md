@@ -6,8 +6,8 @@
         - [Hello World on Windows](https://docs.microsoft.com/en-us/azure/app-service/app-service-web-get-started-java)
         - [Spring Boot on Linux](https://docs.microsoft.com/en-us/azure/java/spring-framework/deploy-spring-boot-java-app-with-maven-plugin)
     - Goals
-        - Config
-        - Deploy
+        - [Config](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Web-App:-Config)
+        - [Deploy](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Web-App:-Deploy)
     - Configuration Details
     - Samples
 - Maven Plugin for Azure Functions
