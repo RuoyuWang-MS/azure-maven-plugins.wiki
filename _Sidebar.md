@@ -12,4 +12,4 @@
     - Samples
 - Maven Plugin for Azure Functions
 - Maven Plugin for Azure Spring Cloud
-- Maven Plugin for Azure Account
+- [Maven Plugin for Azure Account](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Maven-Plugin)
