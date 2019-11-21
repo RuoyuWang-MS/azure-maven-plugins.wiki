@@ -13,3 +13,7 @@
 - Maven Plugin for Azure Functions
 - Maven Plugin for Azure Spring Cloud
 - [Maven Plugin for Azure Account](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Maven-Plugin)
+    - Goals
+        - [Login](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Maven-Plugin:-Login)
+        - [Logout](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Maven-Plugin:-Logout)
+        - [Select-Subscription](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Maven-Plugin:-Select-Subscription)
