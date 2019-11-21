@@ -1,0 +1,15 @@
+- [Home](https://github.com/microsoft/azure-maven-plugins/wiki)
+- Authentication
+- Maven Plugin for Azure Web Apps
+    - Quickstarts
+        - [Hello World on Linux](https://docs.microsoft.com/en-us/azure/app-service/containers/quickstart-java)
+        - [Hello World on Windows](https://docs.microsoft.com/en-us/azure/app-service/app-service-web-get-started-java)
+        - [Spring Boot on Linux](https://docs.microsoft.com/en-us/azure/java/spring-framework/deploy-spring-boot-java-app-with-maven-plugin)
+    - Goals
+        - Config
+        - Deploy
+    - Configuration Details
+    - Samples
+- Maven Plugin for Azure Functions
+- Maven Plugin for Azure Spring Cloud
+- Maven Plugin for Azure Account
