@@ -1,4 +1,4 @@
-# Welcome to Azure Maven Plugins Wiki!
+## Welcome to Azure Maven Plugins Wiki!
 Here you can learn how to deploy your Maven projects to various Azure platforms for Java developers. Please refer to the sidebar on the right for details.
 - [Azure Web App](https://docs.microsoft.com/en-us/azure/app-service/)
 ```xml
