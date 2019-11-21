@@ -4,7 +4,7 @@ All the Azure Maven plugins share the same authentication logic. There are 5 aut
 - [Service Principles in pom.xml](#service-principles-in-pom.xml)
 - [Service Principles in plugin configuration](#service-principles-in-plugin-configuration)
 - [Azure CLI](#azure-cli)
-- [Azure Maven Plugin]
+- [Azure Maven Plugin](#azure-maven-plugin)
 
 ## Service Principles in settings.xml
 
@@ -13,3 +13,5 @@ All the Azure Maven plugins share the same authentication logic. There are 5 aut
 ## Service Principles in plugin configuration
 
 ## Azure CLI
+
+## Azure Maven Plugin
