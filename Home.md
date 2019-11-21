@@ -1,11 +1,8 @@
-This repository contains all Maven plugins for Microsoft Azure services. Complete list of all plugins are shown as below.
+Deploy your Maven projects to various Azure App hosting platforms for Java developers:
+- [Azure Web App](https://docs.microsoft.com/en-us/azure/app-service/)
+  - [Web App on Windows](https://docs.microsoft.com/en-us/azure/app-service/)
+  - [Web App on Linux](https://docs.microsoft.com/en-us/azure/app-service/containers/)
+  - [Web App for Containers](https://docs.microsoft.com/en-us/azure/app-service/containers/quickstart-docker)
+- [Azure Functions](https://docs.microsoft.com/en-us/azure/azure-functions/)
+- [Azure Spring Cloud](https://docs.microsoft.com/en-us/azure/spring-cloud/)
 
-## Maven Plugin for Azure App Service
-
-The Maven Plugin for Azure App Service provides seamless integration into Maven projects, 
-and makes it easier for developers to deploy to different kinds of Azure Web Apps:
-  - [Web App on Windows](https://docs.microsoft.com/en-us/azure/app-service/app-service-web-overview)
-  - [Web App on Linux](https://docs.microsoft.com/azure/app-service-web/app-service-linux-intro)
-  - [Web App for Containers](https://docs.microsoft.com/en-us/azure/app-service/containers/tutorial-custom-docker-image)
-
-## Maven Plugin for Azure Functions
