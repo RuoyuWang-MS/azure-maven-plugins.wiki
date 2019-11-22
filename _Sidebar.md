@@ -1,5 +1,5 @@
 - [Home](https://github.com/microsoft/azure-maven-plugins/wiki)
-- Authentication
+- [Authentication](https://github.com/microsoft/azure-maven-plugins/wiki/Authentication)
 - Maven Plugin for Azure Web Apps
     - Quickstarts
         - [Hello World on Linux](https://docs.microsoft.com/en-us/azure/app-service/containers/quickstart-java)
