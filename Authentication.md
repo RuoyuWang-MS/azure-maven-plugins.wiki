@@ -1,8 +1,8 @@
 ## Overview
 All the Azure Maven plugins share the same authentication logic. There are 4 authentication methods by priority order:
 1. [Service Principles in plugin configuration](#service-principles-in-plugin-configuration)
-1. [Service Principles in settings.xml](#service-principles-in-settings.xml)
-1. [Maven Plugin for Azure Account](#maven-plugin-for-azure-account)
+1. [Service Principles in settings.xml](#service-principles-in-settings.xml) (Recommended for production use)
+1. [Maven Plugin for Azure Account](#maven-plugin-for-azure-account) (Default if no other method are used)
 1. [Azure CLI](#azure-cli)
 
 For example, if you not only have Service Principles configured in your plugin configuration, but also have Azure CLI installed and logged in, the Azure Maven plugins will use the Service Principles in your plugin configuration.
@@ -10,7 +10,9 @@ For example, if you not only have Service Principles configured in your plugin c
 If no credential found, Azure Maven plugins will automatically log you in with the third method by invoking 'azure:login'.
 
 ## Service Principles in plugin configuration
-Use service principals in \<configuration> section of azure plugins like *azure-spring-plugin* in `pom.xml`, for example:
+Follow the instructions in [Create the service principal](https://docs.microsoft.com/cli/azure/create-an-azure-service-principal-azure-cli#create-the-service-principal) to create a service principal which will be used to authenticate with Azure.
+
+Use service principals in \<configuration> section of azure plugins like *azure-spring-cloud-maven-plugin* in `pom.xml`, for example:
 ```xml
 <configuration>
     <auth>            
@@ -21,11 +23,22 @@ Use service principals in \<configuration> section of azure plugins like *azure-
     </auth>
 </configuration>
 ```
+Where the values for the configuration properties are listed in the following table:
+   
+   Property | Required | Description
+   ---|---|---
+   client | true | Specifies the Client ID of your service principal.
+   tenant | true | Specifies the Tenant ID of your service principal.
+   key | false | Specifies the password if your service principal uses password authentication.
+   certificate | false | Specifies the absolute path of your certificate if your service principal uses certificate authentication.<br>**Note**: Only PKCS12 certificates are supported.
+   certificatePassword | false | Specifies the password for your certificate, if there is any.
+   environment | false | Specifies the target Azure cloud environment; the default value is **AZURE**.<br>The possible values are: <br>- `AZURE`<br>- `AZURE_CHINA`<br>- `AZURE_GERMANY`<br>- `AZURE_US_GOVERNMENT`
+
 > Note:  <br>If you specify both `<serverId>` and other configurations like `<client>` and `<tenant>`,  only `<serverId>` will be used, you may be reported by an error if you specified a wrong serverId.
 >        <br>In `pom.xml`, you can not use maven encrypted values.
 
 ## Service Principles in settings.xml
-Use service principals in maven `settings.xml`, you can use *client* and *key*(alternatively you can use *certificate* and *certificatePassword*), you can use maven to protect the *key* and *certificatePassword*, in the following sample, the *key* is encrypted by maven. This approach is the recommended approach.
+It is recommended to store Service Principals above in Maven `settings.xml`. You can use *client* and *key*(alternatively you can use *certificate* and *certificatePassword*), you can use maven to protect the *key* and *certificatePassword*, in the following sample, the *key* is encrypted by maven.
 
 ```xml
 <server>
@@ -53,17 +66,6 @@ in *pom.xml*, the server id is referenced in *serverId*(please be aware that the
 </configuration>
 ```
 
-
-Where the values for the configuration properties are listed in the following table:
-   
-   Property | Required | Description
-   ---|---|---
-   client | true | Specifies the Client ID of your service principal.
-   tenant | true | Specifies the Tenant ID of your service principal.
-   key | false | Specifies the password if your service principal uses password authentication.
-   certificate | false | Specifies the absolute path of your certificate if your service principal uses certificate authentication.<br>**Note**: Only PKCS12 certificates are supported.
-   certificatePassword | false | Specifies the password for your certificate, if there is any.
-   environment | false | Specifies the target Azure cloud environment; the default value is **AZURE**.<br>The possible values are: <br>- `AZURE`<br>- `AZURE_CHINA`<br>- `AZURE_GERMANY`<br>- `AZURE_US_GOVERNMENT`
 ## Maven Plugin for Azure Account
 This method use `azure:login` maven goal from azure-maven-plugin.
 
