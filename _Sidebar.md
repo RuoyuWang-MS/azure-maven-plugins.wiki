@@ -1,5 +1,5 @@
-- [Home](https://github.com/microsoft/azure-maven-plugins/wiki)
-- [Authentication](https://github.com/microsoft/azure-maven-plugins/wiki/Authentication)
+[Home](https://github.com/microsoft/azure-maven-plugins/wiki)\
+[Authentication](https://github.com/microsoft/azure-maven-plugins/wiki/Authentication)
 - [Maven Plugin for Azure Web Apps](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Web-App)
     - Quickstarts
         - [Tomcat on Linux](https://docs.microsoft.com/en-us/azure/app-service/containers/quickstart-java)
@@ -25,4 +25,5 @@
         - [Login](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Maven-Plugin:-Login)
         - [Logout](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Maven-Plugin:-Logout)
         - [Select-Subscription](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Maven-Plugin:-Select-Subscription)
-- [Common Configurations](https://github.com/microsoft/azure-maven-plugins/wiki/Common-Configuration)
+
+[Common Configurations](https://github.com/microsoft/azure-maven-plugins/wiki/Common-Configuration)
