@@ -1,5 +1,12 @@
 ## Overview
 [![Maven Central](https://img.shields.io/maven-central/v/com.microsoft.azure/azure-webapp-maven-plugin.svg)](http://search.maven.org/#search%7Cga%7C1%7Cg%3A%22com.microsoft.azure%22%20AND%20a%3A%22azure-webapp-maven-plugin%22)
+```xml
+<plugin>
+    <groupId>com.microsoft.azure</groupId>
+    <artifactId>azure-webapp-maven-plugin</artifactId>
+    <version>[Please use the latest version above]</version>
+</plugin>
+```
 
 The Maven Plugin for Azure App Service provides seamless integration into Maven projects,
 and makes it easier for developers to deploy your applications to following types of [Azure App Service](https://docs.microsoft.com/en-us/azure/app-service/):
