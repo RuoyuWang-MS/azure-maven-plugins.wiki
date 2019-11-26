@@ -1,13 +1,13 @@
 ## Overview
 All the Azure Maven plugins share the same authentication logic. There are 4 authentication methods by priority order:
-- [Service Principles in plugin configuration](#service-principles-in-plugin-configuration)
-- [Service Principles in settings.xml](#service-principles-in-settings.xml)
-- [Maven Plugin for Azure Account](#maven-plugin-for-azure-account)
-- [Azure CLI](#azure-cli)
+1. [Service Principles in plugin configuration](#service-principles-in-plugin-configuration)
+1. [Service Principles in settings.xml](#service-principles-in-settings.xml)
+1. [Maven Plugin for Azure Account](#maven-plugin-for-azure-account)
+1. [Azure CLI](#azure-cli)
 
 For example, if you not only have Service Principles configured in your plugin configuration, but also have Azure CLI installed and logged in, the Azure Maven plugins will use the Service Principles in your plugin configuration.
 
-If no credential found, Azure Maven plugins will automatically invoke 'azure:login'.
+If no credential found, Azure Maven plugins will automatically log you in with the third method by invoking 'azure:login'.
 
 ## Service Principles in plugin configuration
 Use service principals in \<configuration> section of azure plugins like *azure-spring-plugin* in `pom.xml`, for example:
