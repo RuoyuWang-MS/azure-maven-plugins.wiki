@@ -1,4 +1,4 @@
-#### `azure-functions:add`
+## `azure-functions:add`
 - Create a new Java function and add to the current project.
 - You will be prompted to choose a template and enter parameters. Templates for below triggers are supported as of now:
     - HTTP Trigger
