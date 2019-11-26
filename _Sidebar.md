@@ -11,7 +11,11 @@
     - [Configuration Details](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Web-App:-Configuration-Details)
     - [Samples](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Web-App:-Samples)
 - [Maven Plugin for Azure Functions](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Functions)
+    - Quickstarts
+        - [HTTP Trigger](https://docs.microsoft.com/en-us/azure/azure-functions/functions-create-first-java-maven)
 - [Maven Plugin for Azure Spring Cloud](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Spring-Cloud)
+    - Quickstarts
+        - [Piggy Metrics](https://docs.microsoft.com/en-us/azure/spring-cloud/spring-cloud-quickstart-launch-app-maven)
 - [Maven Plugin for Azure Account](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Maven-Plugin)
     - Goals
         - [Login](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Maven-Plugin:-Login)
