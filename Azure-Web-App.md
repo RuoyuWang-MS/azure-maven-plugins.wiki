@@ -4,7 +4,7 @@
 <plugin>
     <groupId>com.microsoft.azure</groupId>
     <artifactId>azure-webapp-maven-plugin</artifactId>
-    <version>[Please use the latest version above]</version>
+    <version>[Use the latest version above]</version>
 </plugin>
 ```
 
