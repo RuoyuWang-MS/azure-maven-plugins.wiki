@@ -10,8 +10,8 @@
         - [Deploy](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Web-App:-Deploy)
     - [Configuration Details](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Web-App:-Configuration-Details)
     - [Samples](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Web-App:-Samples)
-- Maven Plugin for Azure Functions
-- Maven Plugin for Azure Spring Cloud
+- [Maven Plugin for Azure Functions] (https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Functions)
+- [Maven Plugin for Azure Spring Cloud] (https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Spring-Cloud)
 - [Maven Plugin for Azure Account](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Maven-Plugin)
     - Goals
         - [Login](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Maven-Plugin:-Login)
