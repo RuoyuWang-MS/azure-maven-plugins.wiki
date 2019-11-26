@@ -78,4 +78,4 @@ It will detect whether a browser is available and open the browser or print a de
     $ az login
     $ az account set --subscription <put your subscription guid here>
 ```
-This will create credential files under `$HOME/.azure/` that Azure Maven plugins will automatically consume if no any other credential are provided.
+This will create credential files under `$HOME/.azure/` that Azure Maven plugins will automatically consume if no any other credentials provided.
