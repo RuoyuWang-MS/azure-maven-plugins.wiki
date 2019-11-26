@@ -1,6 +1,5 @@
 - [Home](https://github.com/microsoft/azure-maven-plugins/wiki)
 - [Authentication](https://github.com/microsoft/azure-maven-plugins/wiki/Authentication)
-- [Common Configurations](https://github.com/microsoft/azure-maven-plugins/wiki/Common-Configuration)
 - [Maven Plugin for Azure Web Apps](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Web-App)
     - Quickstarts
         - [Tomcat on Linux](https://docs.microsoft.com/en-us/azure/app-service/containers/quickstart-java)
@@ -14,6 +13,10 @@
 - [Maven Plugin for Azure Functions](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Functions)
     - Quickstarts
         - [HTTP Trigger](https://docs.microsoft.com/en-us/azure/azure-functions/functions-create-first-java-maven)
+    - [Archetype](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Functions:-Archetype)
+    - Goals
+        - [Deploy](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Functions:-Deploy)
+    - [Configuration Details](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Web-App:-Configuration-Details)
 - [Maven Plugin for Azure Spring Cloud](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Spring-Cloud)
     - Quickstarts
         - [Piggy Metrics](https://docs.microsoft.com/en-us/azure/spring-cloud/spring-cloud-quickstart-launch-app-maven)
@@ -22,3 +25,4 @@
         - [Login](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Maven-Plugin:-Login)
         - [Logout](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Maven-Plugin:-Logout)
         - [Select-Subscription](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Maven-Plugin:-Select-Subscription)
+- [Common Configurations](https://github.com/microsoft/azure-maven-plugins/wiki/Common-Configuration)
