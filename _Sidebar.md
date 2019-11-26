@@ -15,11 +15,18 @@
         - [HTTP Trigger](https://docs.microsoft.com/en-us/azure/azure-functions/functions-create-first-java-maven)
     - [Archetype](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Functions:-Archetype)
     - Goals
+        - [package](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Functions:-Package)
+        - [add](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Functions:-Add)
+        - [run](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Functions:-Run)
         - [Deploy](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Functions:-Deploy)
     - [Configuration Details](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Functions:-Configuration-Details)
 - [Maven Plugin for Azure Spring Cloud](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Spring-Cloud)
     - Quickstarts
         - [Piggy Metrics](https://docs.microsoft.com/en-us/azure/spring-cloud/spring-cloud-quickstart-launch-app-maven)
+    - Goals
+        - [Config](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Spring-Cloud:-Config)
+        - [Deploy](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Spring-Cloud:-Deploy)
+    - [Configuration Details](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Spring-Cloud:-Configuration-Details)
 - [Maven Plugin for Azure Account](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Maven-Plugin)
     - Goals
         - [Login](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Maven-Plugin:-Login)
