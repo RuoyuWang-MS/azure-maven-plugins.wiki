@@ -9,7 +9,7 @@
 ```
 
 The Maven Plugin for Azure App Service provides seamless integration into Maven projects,
-and makes it easier for developers to deploy your applications to following types of [Azure App Service](https://docs.microsoft.com/en-us/azure/app-service/):
+and makes it easier for developers to deploy your applications to following types of [Azure Web App](https://docs.microsoft.com/en-us/azure/app-service/):
   - [Web App on Linux](https://docs.microsoft.com/azure/app-service-web/app-service-linux-intro)
   - [Web App on Windows](https://docs.microsoft.com/en-us/azure/app-service/app-service-web-overview)
   - [Web App for Containers](https://docs.microsoft.com/en-us/azure/app-service/containers/tutorial-custom-docker-image)
