@@ -2,7 +2,7 @@
 [Authentication](https://github.com/microsoft/azure-maven-plugins/wiki/Authentication)
 - [Maven Plugin for Azure Web Apps](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Web-App)
     - Quickstarts
-        - [Tomcat on Linux](https://docs.microsoft.com/en-us/azure/app-service/containers/quickstart-java)
+        - <a href="https://docs.microsoft.com/en-us/azure/app-service/containers/quickstart-java" target="_blank">Tomcat on Linux</a>
         - [Tomcat on Windows](https://docs.microsoft.com/en-us/azure/app-service/app-service-web-get-started-java)
         - [Spring Boot on Linux (Jar)](https://docs.microsoft.com/en-us/azure/java/spring-framework/deploy-spring-boot-java-app-with-maven-plugin)
     - Goals
