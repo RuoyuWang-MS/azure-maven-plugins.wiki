@@ -5,6 +5,7 @@ Property | Required | Description
 `<resourceGroup>` | true | Specifies the Azure Resource Group for your Azure Functions.
 `<appName>` | true | Specifies the name of your Azure Functions.
 `<region>`* | false | Specifies the region where your Azure Functions will be hosted; default value is **westus**. All valid regions are at [Supported Regions](#supported-regions) section.
+`<runtime>` | false |The runtime environment configuration, default runtime is **windows**. Details could be found in [Runtime](#runtime) section.
 `<pricingTier>`* | false | Specifies the pricing tier for your Azure Functions; default value is **Consumption**. All valid pricing tiers are at [Supported Pricing Tiers](#supported-pricing-tiers) section.
 `<appServicePlanResourceGroup>` | false | Specifies the resource group of the existing App Service Plan when you do not want to create a new one. If this setting is not specified, the plugin will use the value defined in `<resourceGroup>`.
 `<appServicePlanName>` | false | Specifies the name of the existing App Service Plan when you do not want to create a new one.
@@ -53,3 +54,23 @@ Read more at [Azure App Service Plan Pricing](https://azure.microsoft.com/en-us/
 - `P1V2`
 - `P2V2`
 - `P3V2`
+
+### Runtime
+Supported <os> values are Linux, Windows and Docker.
+```
+<runtime>
+    <os>windows</os>
+</runtime>
+```
+
+For docker runtime function, please please set the following parameters
+```
+<runtime>
+    <os>docker</os>
+    <image>[hub-user/]repo-name[:tag]</image>
+    <serverId></serverId>
+   <registryUrl></registryUrl>
+</runtime>
+```
+
+> For private docker images, please set your `username` and `password` in maven `settings.xml` and refer it with `<serverId>` in runtime configuration
