@@ -69,7 +69,7 @@ For docker runtime function, please please set the following parameters
     <os>docker</os>
     <image>[hub-user/]repo-name[:tag]</image>
     <serverId></serverId>
-   <registryUrl></registryUrl>
+    <registryUrl></registryUrl>
 </runtime>
 ```
 
