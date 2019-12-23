@@ -1,5 +1,5 @@
 ## Overview
-Azure Maven plugin provides basic authentication functions for all Azure Maven plugins. 
+Azure Maven plugin provides basic functions for all Azure maven plugins, for now mostly on authentication with Azure, eg: login.
 
 ## Prerequisites
 Tool | Required Version
