@@ -6,12 +6,10 @@ Note, in current version, only windows(local) is tested, please install latest g
 
 ## Step 1: prepare you azure function project
 
-    ```
-    mvn archetype:generate -DarchetypeGroupId=com.microsoft.azure -DarchetypeArtifactId=azure-functions-archetype 
-    
-    <Follow https://docs.microsoft.com/en-us/azure/azure-functions/functions-create-first-java-maven to create your azure function java project(maven)>
-
-    ```
+``` cmd
+  mvn archetype:generate -DarchetypeGroupId=com.microsoft.azure -DarchetypeArtifactId=azure-functions-archetype 
+```
+> Follow https://docs.microsoft.com/en-us/azure/azure-functions/functions-create-first-java-maven to create your azure function java project(maven)
 
 ## Step 2: add `build.gradle` and `settings.gradle` to your azure function project
 
