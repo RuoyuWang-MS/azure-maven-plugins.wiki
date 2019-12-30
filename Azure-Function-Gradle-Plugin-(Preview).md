@@ -1,8 +1,8 @@
-> Azure Function Gradle Plugin is in alpha stage, API may changed or removed in stable releases.
+> Azure Function Gradle Plugin is in Alpha stage, API may be changed or removed in stable releases.
 
-# How to use gradle functions plugin
+# How to use Gradle plugin for Azure Functions 
 
-Note, in current version, only windows(local) is supported, please install latest gradle 6.0.1, and latest azure function cli.
+Note, in current version, only windows(local) is tested, please install latest gradle 6.0.1, and latest [Function Core Tools](https://github.com/Azure/azure-functions-core-tools). This plugin use Azure CLI for authentication, please make sure you have Azure CLI installed and logged in.
 
 ## Step 1: prepare you azure function project
 
@@ -13,8 +13,9 @@ Note, in current version, only windows(local) is supported, please install lates
 
     ```
 
-## Step 2: go to your function project, copy the content of `build.gradle` to your azure function project:
+## Step 2: add `build.gradle` and `settings.gradle` to your azure function project
 
+the content of build.gradle, remember to replace <your subscription ID>：
 ```groovy
 buildscript {
   repositories {
@@ -49,7 +50,7 @@ repositories {
 }
  
 azurefunctions {
-    subscription = '685ba005-af8d-4b04-8f16-a7bf38b2eb5a'
+    subscription = <your subscription ID>
     resourceGroup = 'java-functions-group'
     appName = 'fabrikam-functions-20191216104001380-01'
     pricingTier = 'Consumption'
