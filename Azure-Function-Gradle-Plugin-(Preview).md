@@ -2,8 +2,15 @@
 
 # How to use Gradle plugin for Azure Functions 
 
-Note, in current version, only windows(local) is tested, please install latest gradle 6.0.1, and latest [Function Core Tools](https://github.com/Azure/azure-functions-core-tools). This plugin use Azure CLI for authentication, please make sure you have Azure CLI installed and logged in.
-
+## Prerequisites 
+In current version, only windows(local) is tested, please install:
+- Gradle 6.0.1
+- Latest [Function Core Tools](https://github.com/Azure/azure-functions-core-tools)
+- Azure CLI. This plugin use Azure CLI for authentication, please make sure you have Azure CLI installed and logged in.
+```bash
+az login
+az account set -s <your subscription id>
+```
 ## Step 1: prepare you azure function project
 
 ``` cmd
