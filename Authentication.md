@@ -95,5 +95,5 @@ Please specific which subscription to use if you have multi subscription in your
 2. Set default subscription of correspond auth methods
     - Azure CLI : you could use `az account set -s <subscriptionId>` to set the subscription of azure cli.
     - Maven Plugin for Azure Account : you could use `mvn azure:select-subscripion` to set the default subscription for azure maven plugin.
-3. Maven plugin will use the first subscription returned by Azure as the subscription, and a warning message will be shown in this case
+3. If none of above method applied, Maven plugins will use the first subscription returned by Azure as the subscription, and a warning message will be shown in this case.
 > Subscription is required for azure resource management and exception will be thrown if no available subscription is founded in current account, you may start a free account [here](https://azure.microsoft.com/en-us/free/)
