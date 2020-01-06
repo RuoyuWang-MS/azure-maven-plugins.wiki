@@ -5,7 +5,7 @@ All the Azure Maven plugins share the same authentication logic. There are 4 aut
 1. [Maven Plugin for Azure Account](#maven-plugin-for-azure-account) (Default if no other method are used)
 1. [Azure CLI](#azure-cli)
 
-For example, if you not only have Service Principles configured in your plugin configuration, but also have Azure CLI installed and logged in, the Azure Maven plugins will use the Service Principles in your plugin configuration.
+For example, if you have both Service Principles configured in your plugin configuration and Azure CLI installed and logged in, the Azure Maven plugins will use the Service Principles in your plugin configuration.
 
 If no credential found, Azure Maven plugins will automatically log you in with the third method like OAuth or DeviceLogin provided by Maven Plugin for Azure Account.
 
