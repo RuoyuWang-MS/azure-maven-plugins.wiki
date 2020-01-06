@@ -10,19 +10,19 @@ For example, if you not only have Service Principles configured in your plugin c
 If no credential found, Azure Maven plugins will automatically log you in with the third method like OAuth or DeviceLogin provided by Maven Plugin for Azure Account.
 
 ### AuthType
-You could specific which authentication method to use with `<AuthType>` in Maven configuration, the default value is **auto**, and here are all the valid values
+You can specify which authentication method to use with `<AuthType>` in Maven configuration, the default value is **auto**, and here are all the valid values
 - service_principal
-    * Will using credential specified in plugin configuration or Maven settings.xml
+    * Will use credential specified in plugin configuration or Maven settings.xml
 - azure_secret_file
-    * Will using credential provided by Maven Plugin for Azure Account
+    * Will use credential provided by Maven Plugin for Azure Account
 - azure_cli
 - cloud_shell
-    * Will using credential provided by Azure CLI
+    * Will use credential provided by Azure CLI
     * `cloud_shell` is used in Azure Cloud Shell only, which equals to azure_cli
 - oauth
-    * Will using OAuth method provided by Maven Plugin for Azure Account
+    * Will use OAuth method provided by Maven Plugin for Azure Account
 - device_login
-    * Will using device login method provided by Maven Plugin for Azure Account
+    * Will use device login method provided by Maven Plugin for Azure Account
 - auto
     * Will try all the auth methods in the following sequence: service_principal, azure_secret_file, cloud_shell, azure_cli, oauth, device_login
 
