@@ -7,7 +7,26 @@ All the Azure Maven plugins share the same authentication logic. There are 4 aut
 
 For example, if you not only have Service Principles configured in your plugin configuration, but also have Azure CLI installed and logged in, the Azure Maven plugins will use the Service Principles in your plugin configuration.
 
-If no credential found, Azure Maven plugins will automatically log you in with the third method by invoking 'azure:login'.
+If no credential found, Azure Maven plugins will automatically log you in with the third method like OAuth or DeviceLogin provided by Maven Plugin for Azure Account.
+
+### AuthType
+You could specific which authentication method to use with `<AuthType>` in Maven configuration, the default value is **auto**, and here are all the valid values
+- service_principal
+    * Will using credential specified in plugin configuration or Maven settings.xml
+- azure_secret_file
+    * Will using credential provided by Maven Plugin for Azure Account
+- azure_cli
+- cloud_shell
+    * Will using credential provided by Azure CLI
+    * `cloud_shell` is used in Azure Cloud Shell only, which equals to azure_cli
+- oauth
+    * Will using OAuth method provided by Maven Plugin for Azure Account
+- device_login
+    * Will using device login method provided by Maven Plugin for Azure Account
+- auto
+    * Will try all the auth methods in the following sequence: service_principal, azure_secret_file, cloud_shell, azure_cli, oauth, device_login
+
+> Maven plugin will only try the specific authentication method(except `auto`) if `<AuthType>` is set in configuration. 
 
 ### Service Principles in plugin configuration
 Follow the instructions in [Create the service principal](https://docs.microsoft.com/cli/azure/create-an-azure-service-principal-azure-cli#create-the-service-principal) to create a service principal which will be used to authenticate with Azure.
@@ -78,7 +97,13 @@ It will detect whether a browser is available and open the browser or print a de
     $ az login
     $ az account set --subscription <put your subscription guid here>
 ```
-This will create credential files under `$HOME/.azure/` that Azure Maven plugins will automatically consume if no any other credentials provided.
+This will create credential files under `$HOME/.azure/` that Azure Maven plugins will automatically consume if no any other credentials provided, or you may specify to use Azure CLI credential with following configuration
+
+```xml
+<configuration>
+     <authType>azure_cli</authType>
+</configuration>
+```
 
 ## Subscription
 Please specific which subscription to use if you have multi subscription in your Azure account,here are the methods to set subscription in priority order.
