@@ -15,7 +15,7 @@ You can specify which authentication method to use with `<authType>` in Maven co
     * Will use credential specified in plugin configuration or Maven settings.xml, this is also the first priority authentication method in `auto`
 - azure_auth_maven_plugin
     * Will use credential provided by Azure Auth Maven Plugin, it will first consume existing secret files, and will guide you auth with Oath or Device Login if you hadn't authenticated with Auth Maven Plugin before. 
-- azure cli
+- azure_cli
     * Will use credential provided by Azure CLI, this could also be used in Azure Cloud Shell.
 - auto
     * Will try all the auth methods in the following sequence: service_principal, azure_auth_maven_plugin(existing secret files), azure_cli, azure_auth_maven_plugin
