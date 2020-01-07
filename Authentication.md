@@ -9,7 +9,7 @@ For example, if you have not only Service Principles configured in your plugin c
 
 If no credential found, Azure Maven plugins will automatically log you in with the third method like OAuth or DeviceLogin provided by Maven Plugin for Azure Account.
 
-### AuthType
+### AuthType (Coming soon, will start from Web App 1.9.0)
 You can specify which authentication method to use with `<authType>` in Maven configuration, the default value is **auto**, and here are all the valid values
 - service_principal
     * Will use credential specified in plugin configuration or Maven settings.xml, this is also the first priority authentication method in `auto`
