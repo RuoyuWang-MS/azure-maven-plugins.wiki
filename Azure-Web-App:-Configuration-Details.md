@@ -63,8 +63,11 @@ Property | Description
 `includes` | A list of patterns to include, e.g. `**/*.war`.
 `excludes` | A list of patterns to exclude, e.g. `**/*.xml`.
 
-> Note: The `<targetPath>` is relative to the `/site/wwwroot/` folder except one case: it is relative to the
+> Note1: By default, the `<targetPath>` is relative to the `/site/wwwroot/` folder except one case: it is relative to the
 `/site/wwwroot/webapps` when you deploy the war package.
+
+> Note2: If `<targetPath>` is started with '/', then `<targetPath>` will be regarded as a absolute path, you could deploy external resources to folders outside `wwwroot` in this method
+
 
 ## `<region>`
 Some valid regions are listed as below. All valid regions please refer to [Azure Region Availability](https://azure.microsoft.com/en-us/global-infrastructure/services/?regions=all&products=app-service).
