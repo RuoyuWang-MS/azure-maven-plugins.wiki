@@ -40,20 +40,26 @@ All valid regions are listed as below. Read more at [Azure Region Availability](
 - `southindia`
 
 ### Supported Pricing Tiers
-Consumption plan is the default if you don't specify anything for your Azure Functions.
-You can also run Functions within your App Service Plan. All valid App Service plan pricing tiers are listed as below.
+**Consumption plan** is the default if you don't specify anything for your Azure Functions.
+
+You can also run Functions within your App Service Plan. Both [Premium plan](https://docs.microsoft.com/en-us/azure/azure-functions/functions-scale#premium-plan) and [Dedicated plan](https://docs.microsoft.com/en-us/azure/azure-functions/functions-scale#app-service-plan) are supoorted. All valid pricing tiers are listed as below.
 Read more at [Azure App Service Plan Pricing](https://azure.microsoft.com/en-us/pricing/details/app-service/).
-- `F1`
-- `D1`
-- `B1`
-- `B2`
-- `B3`
-- `S1`
-- `S2`
-- `S3`
-- `P1V2`
-- `P2V2`
-- `P3V2`
+- [Dedicated plan](https://docs.microsoft.com/en-us/azure/azure-functions/functions-scale#app-service-plan)
+  - `F1`
+  - `D1`
+  - `B1`
+  - `B2`
+  - `B3`
+  - `S1`
+  - `S2`
+  - `S3`
+  - `P1V2`
+  - `P2V2`
+  - `P3V2`
+- [Premium plan](https://docs.microsoft.com/en-us/azure/azure-functions/functions-scale#premium-plan)
+  - `EP1`
+  - `EP2`
+  - `EP3`
 
 ### Runtime
 Supported <os> values are Linux, Windows and Docker.
