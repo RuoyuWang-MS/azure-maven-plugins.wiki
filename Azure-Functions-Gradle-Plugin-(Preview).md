@@ -88,9 +88,9 @@ rootProject.name = 'fabrikam-functions'
 
 This step is to test whether your local env is ready.
 
-## Step 4: run `gradle azureFunctionsPackage` (equals to `mvn package`)
+## Step 4: run `gradle azureFunctionsPackage`
 
-This step is to prepare your staging folder.
+This step is to prepare your staging folder (equals to `mvn package`).
 
 ## Step 4: run `gradle azureFunctionsRun`
 
