@@ -31,7 +31,7 @@ buildscript {
     }
   }
   dependencies {
-    classpath "com.microsoft.azure:azure-functions-gradle-plugin:0.1.0-SNAPSHOT"
+    classpath "com.microsoft.azure:azure-functions-gradle-plugin:0.1.1-SNAPSHOT"
   }
 }
 
@@ -88,11 +88,15 @@ rootProject.name = 'fabrikam-functions'
 
 This step is to test whether your local env is ready.
 
-## Step 4: run `gradle azureFunctionsRun --stacktrace --info`
+## Step 4: run `gradle azureFunctionsPackage` (equals to `mvn package`)
 
-Test local run mojo behaviour like maven functions plugin
+This step is to prepare your staging folder.
+
+## Step 4: run `gradle azureFunctionsRun`
+
+Test local run mojo behavior like maven functions plugin(equals to `mvn azure-functions:run`)
 
 
-## Step 5: run `gradle azureFunctionsDeploy --stacktrace --info`
+## Step 5: run `gradle azureFunctionsDeploy`
 
-Test local deploy mojo behaviour like maven functions plugin
+Test local deploy mojo behavior like maven functions plugin(equals to `mvn azure-functions:deploy`)
