@@ -92,11 +92,11 @@ This step is to test whether your local env is ready.
 
 This step is to prepare your staging folder (equals to `mvn package`).
 
-## Step 4: run `gradle azureFunctionsRun`
+## Step 5: run `gradle azureFunctionsRun`
 
 Test local run mojo behavior like maven functions plugin(equals to `mvn azure-functions:run`)
 
 
-## Step 5: run `gradle azureFunctionsDeploy`
+## Step 6: run `gradle azureFunctionsDeploy`
 
 Test local deploy mojo behavior like maven functions plugin(equals to `mvn azure-functions:deploy`)
