@@ -49,11 +49,10 @@ Supported Value | Description
 `jetty 9.1.0.20131115` | Jetty 9.1.0.v20131115
 `jetty 9.3` | Newest Jetty 9.3
 `jetty 9.3.13.20161014` | Jetty 9.3.13.v20161014
+`java 8` | Java SE 8
+`java 11` | Java SE 11
 
 > Note1: It is recommended to ignore the minor version number so that the latest supported web container will be used in your Web App.
-
-> Note2: If project `<packaging>` is set to `jar`, maven plugin will deploy your project to correspond Java SE runtime, `<webcontainer>` will not work in this situation.
-
 
 ## `<resource>`
 Property | Description
