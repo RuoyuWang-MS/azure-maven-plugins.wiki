@@ -4,7 +4,7 @@
 
 ## Prerequisites 
 In current version, only windows(local) is tested, please install:
-- Gradle 6.0.1
+- Gradle 4.10+
 - Latest [Function Core Tools](https://github.com/Azure/azure-functions-core-tools)
 - Azure CLI. This plugin use Azure CLI for authentication, please make sure you have Azure CLI installed and logged in.
 ```bash
@@ -26,12 +26,15 @@ buildscript {
   repositories {
     mavenCentral()
     maven {
+        url 'https://oss.sonatype.org/content/repositories/snapshots/'
+    }
+    maven {
       url 'https://pkgs.dev.azure.com/azure-toolkits/Java/_packaging/azure-toolkits-maven/maven/v1'
       name 'azure-toolkits-maven'
     }
   }
   dependencies {
-    classpath "com.microsoft.azure:azure-functions-gradle-plugin:0.1.1-SNAPSHOT"
+    classpath "com.microsoft.azure:azure-functions-gradle-plugin:1.0.0-SNAPSHOT"
   }
 }
 
@@ -68,7 +71,7 @@ azurefunctions {
     }
 
     authentication {
-        type = 'azure-cli' 
+        type = 'azure_cli' 
     }
     localDebug = "transport=dt_socket,server=y,suspend=n,address=5005"
     deployment {
@@ -94,9 +97,9 @@ This step is to prepare your staging folder (equals to `mvn package`).
 
 ## Step 5: run `gradle azureFunctionsRun`
 
-Test local run mojo behavior like maven functions plugin(equals to `mvn azure-functions:run`)
+Test local run behavior like maven functions plugin(equals to `mvn azure-functions:run`)
 
 
 ## Step 6: run `gradle azureFunctionsDeploy`
 
-Test local deploy mojo behavior like maven functions plugin(equals to `mvn azure-functions:deploy`)
+Test local deploy behavior like maven functions plugin(equals to `mvn azure-functions:deploy`)
