@@ -10,7 +10,7 @@ Property | Required | Description
 `<appServicePlanResourceGroup>` | false | Specifies the resource group of the existing App Service Plan when you do not want to create a new one. If this setting is not specified, the plugin will use the value defined in `<resourceGroup>`.
 `<appServicePlanName>` | false | Specifies the name of the existing App Service Plan when you do not want to create a new one.
 `<appSettings>` | false | Specifies the application settings for your Azure Functions, which are defined in name-value pairs like following example:<br>`<property>`<br>&nbsp;&nbsp;&nbsp;&nbsp;`<name>xxxx</name>`<br>&nbsp;&nbsp;&nbsp;&nbsp;`<value>xxxx</value>`<br>`</property>`
-`<deploymentType>` | false | Specifies the deployment approach you want to use.<br>The default value is **`zip`**. When `<deploymentType>` is **zip** and **WEBSITE_RUN_FROM_PACKAGE** in appSettings values **1**, the function will be deployed and run from package, you may visit [here](https://docs.microsoft.com/en-us/azure/azure-functions/run-functions-from-deployment-package) for more information.
+`<deploymentType>` | false | Specifies the deployment approach you want to use. All valid regions are at [Supported Deployment Type](#supported-deployment-type) section.
 `<httpProxyHost>` | false | Specifies an optional HTTP proxy to connect to Azure through.
 `<httpProxyPort>` | false | Specifies an optional HTTP proxy port to connect to Azure through <br>The default value is **80**.
 `<localDebugConfig>` | false | The config string of debug options, you may visit [here](https://docs.oracle.com/javase/7/docs/technotes/guides/jpda/conninv.html) for more information. The default value is `transport=dt_socket,server=y,suspend=n,address=5005`;
@@ -61,7 +61,7 @@ Read more at [Azure App Service Plan Pricing](https://azure.microsoft.com/en-us/
   - `EP2`
   - `EP3`
 
-### Runtime
+### Supported Runtime
 Supported <os> values are Linux, Windows and Docker.
 ```
 <runtime>
@@ -80,3 +80,18 @@ For docker runtime function, please please set the following parameters
 ```
 
 > For private docker images, please set your `username` and `password` in maven `settings.xml` and refer it with `<serverId>` in runtime configuration
+
+### Supported Deployment Type
+
+Maven plugin will select deployment method by runtime configuration automatically: 
+- For Windows Function Apps, the default deployment method is RUN_FROM_ZIP
+- For Linux Function Apps, RUN_FROM_BLOB will be used for apps with Consumption and Premium App Service Plan, RUN_FROM_ZIP will be used for apps with Dedicated App Service Plan.
+
+All valid deployment type are listed as below.
+- FTP
+- ZIP
+- MSDEPLOY
+- RUN_FROM_ZIP
+- RUN_FROM_BLOB
+
+> Note: Both RUN_FROM_ZIP and RUN_FROM_BLOB are implement of [run from package](https://docs.microsoft.com/en-us/azure/azure-functions/run-functions-from-deployment-package), RUN_FROM_ZIP will deploy the artifact with ZIP deploy and set `WEBSITE_RUN_FROM_PACKAGE` to 1; RUN_FROM_BLOB will upload the artifact to blob storage and set `WEBSITE_RUN_FROM_PACKAGE` to correspond blob url.
