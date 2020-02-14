@@ -28,7 +28,6 @@ Supported Value | Description
 ---|---
 `tomcat 8.5` | Newest Tomcat 8.5
 `tomcat 9.0` | Tomcat 9.0
-`wildfly 14` | WildFly 14 (For jre8 only)
 `jre8` | Java SE 8
 `java11` | Java SE 11
 
