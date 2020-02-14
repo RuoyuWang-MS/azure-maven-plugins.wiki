@@ -47,9 +47,6 @@ Where the values for the configuration properties are listed in the following ta
    certificatePassword | false | Specifies the password for your certificate, if there is any.
    environment | false | Specifies the target Azure cloud environment; the default value is **AZURE**.<br>The possible values are: <br>- `AZURE`<br>- `AZURE_CHINA`<br>- `AZURE_GERMANY`<br>- `AZURE_US_GOVERNMENT`
 
-> Note:  <br>If you specify both `<serverId>` and other configurations like `<client>` and `<tenant>`,  only `<serverId>` will be used, you may be reported by an error if you specified a wrong serverId.
->        <br>In `pom.xml`, you can not use maven encrypted values.
-
 ### Service Principles in settings.xml
 It is recommended to store Service Principals above in Maven `settings.xml`. You can use *client* and *key*(alternatively you can use *certificate* and *certificatePassword*), you can use maven to protect the *key* and *certificatePassword*, in the following sample, the *key* is encrypted by maven.
 
@@ -78,6 +75,9 @@ in *pom.xml*, the server id is referenced in *serverId*(please be aware that the
       </auth>
 </configuration>
 ```
+
+> Note:  <br>If you specify both `<serverId>` and other configurations like `<client>` and `<tenant>` in last chapter,  only `<serverId>` will be used, you may be reported by an error if you specified a wrong serverId.
+>        <br>In `pom.xml`, you can not use maven encrypted values.
 
 ### Maven Plugin for Azure Account
 This method use `azure:login` maven goal from azure-maven-plugin. Check [here](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Maven-Plugin) for details.
