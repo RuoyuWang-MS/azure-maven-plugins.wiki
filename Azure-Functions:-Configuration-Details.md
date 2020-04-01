@@ -75,11 +75,23 @@ For docker runtime function, please please set the following parameters
     <os>docker</os>
     <image>[hub-user/]repo-name[:tag]</image>
     <serverId></serverId>
-    <registryUrl></registryUrl>
+    <registryUrl></registryUrl> <!- could be omitted for docker hub images -->
 </runtime>
 ```
 
-> For private docker images, please set your `username` and `password` in maven `settings.xml` and refer it with `<serverId>` in runtime configuration
+> For private docker images, please set your `username` and `password` in maven `settings.xml` and refer it with `<serverId>` in runtime configuration, below is an example
+>    ```
+>    ...
+>    <servers>
+>    ...
+>        <server>
+>            <id>SERVER_ID</id>
+>            <username> </username>
+>            <password> </password>
+>        </server>
+>    </servers>
+>    ```
+
 
 ### Supported Deployment Type
 
