@@ -18,6 +18,10 @@ Maven | 3.0 and above
 >Note: [See how to install Azure Functions Core Tools - 2.x](https://aka.ms/azfunc-install)
 
 ## Common Questions
+**Q** : Where can I find the valid values for function configuration, like `<pricingTier>` and `<region>`
+
+**A** : You could find these values in [Configuration Details](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Functions:-Configuration-Details)
+
 **Q: Can I upload other static content, e.g. HTML files, as part of the function deployment?**
 
 **A:** You can achieve this by adding configurations for the `maven-resources-plugin`. For example:
