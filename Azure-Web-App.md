@@ -20,3 +20,9 @@ Tool | Required Version
 ---|---
 JDK | 1.8 or above
 Maven | 3.0 or above
+
+## Common Questions
+
+**Q: How can I deploy multi web app to one App Service with maven plugin?**
+
+**A:** For tomcat app services, you could set different `<targetPath>` in `<resource>` to deploy multi app to one app service. More details
