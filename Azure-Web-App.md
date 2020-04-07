@@ -25,4 +25,4 @@ Maven | 3.0 or above
 
 **Q: How can I deploy multi web app to one App Service with maven plugin?**
 
-**A:** For tomcat app services, you could set different `<targetPath>` in `<resource>` to deploy multi app to one app service. More details
+**A:** For tomcat app services, you could set different `<targetPath>` in `<resource>` to deploy multi app to one app service. [More details](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Web-App:-Configuration-Details#resource)
