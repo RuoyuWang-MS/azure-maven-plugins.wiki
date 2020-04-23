@@ -25,15 +25,14 @@ azure-functions-samples-java
 gradle jar
 ```
 
-## Step 4: run `gradle azureFunctionsPackage`
+## Step 3: run `gradle azureFunctionsPackage`
 
 This step is to prepare your staging folder (equals to `mvn package`).
 
-## Step 5: run `gradle azureFunctionsRun`
+## Step 4: run `gradle azureFunctionsRun`
 
 Test local run behavior like maven functions plugin(equals to `mvn azure-functions:run`)
 
-
-## Step 6: run `gradle azureFunctionsDeploy`
+## Step 5: run `gradle azureFunctionsDeploy`
 
 Test local deploy behavior like maven functions plugin(equals to `mvn azure-functions:deploy`)
