@@ -1,4 +1,4 @@
-> Azure Function Gradle Plugin is in Alpha stage, API may be changed or removed in stable releases.
+> As Azure Functions Plugin for Gradle is open-sourced, you can navigate [here](https://github.com/microsoft/azure-gradle-plugins/tree/master/azure-functions-gradle-plugin) for more details
 
 # How to use Gradle plugin for Azure Functions 
 
@@ -14,68 +14,16 @@ az account set -s <your subscription id>
 ## Step 1: prepare you azure function project
 
 ``` cmd
-  mvn archetype:generate -DarchetypeGroupId=com.microsoft.azure -DarchetypeArtifactId=azure-functions-archetype 
-```
-> Follow https://docs.microsoft.com/en-us/azure/azure-functions/functions-create-first-java-maven to create your azure function java project(maven)
-
-## Step 2: add `build.gradle` and `settings.gradle` to your azure function project
-
-the content of build.gradle, remember to replace <your subscription ID>：
-```groovy
-plugins {
-  id "com.microsoft.azure.azurefunctions" version "1.0.1"
-}
-apply plugin: "java"
-
-group 'com.fabrikam.functions'
-version '1.0-SNAPSHOT'
- 
-dependencies {
-  implementation 'com.microsoft.azure.functions:azure-functions-java-library:1.3.1'
-  testCompile 'org.mockito:mockito-core:2.23.4'
-  testCompile 'org.junit.jupiter:junit-jupiter-api:5.4.2'
-}
-
-sourceCompatibility = '1.8'
-targetCompatibility = '1.8'
-
-repositories {
-    mavenCentral()
-}
- 
-azurefunctions {
-    subscription = <your subscription ID>
-    resourceGroup = 'java-functions-group'
-    appName = 'fabrikam-functions-20191216104001380-01'
-    pricingTier = 'Consumption'
-    region = 'westus'
-    runtime {
-      os = 'windows'
-    }
-    appSettings {
-        foo = 'bar'
-    }
-
-    authentication {
-        type = 'azure_cli' 
-    }
-    localDebug = "transport=dt_socket,server=y,suspend=n,address=5005"
-    deployment {
-        type = 'run_from_blob'
-    }
-}
-```
-
-the content of settings.gradle：
-
-```
-rootProject.name = 'fabrikam-functions'
+git clone https://github.com/Azure-Samples/azure-functions-samples-java
 ```
 
 
-## Step 3: run `gradle jar --info`
+## Step 2: Package your jar
 
-This step is to test whether your local env is ready.
+``` cmd
+azure-functions-samples-java
+gradle jar
+```
 
 ## Step 4: run `gradle azureFunctionsPackage`
 
