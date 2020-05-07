@@ -18,7 +18,7 @@ Here is a sample configuration:
         <cpu>1</cpu>
         <memoryInGB>4</memoryInGB>
         <instanceCount>1</instanceCount>
-        <runtimeVersion>8</runtimeVersion>
+        <runtimeVersion>Java 8</runtimeVersion>
         <jvmOptions>-XX:+UseG1GC -XX:+UseStringDeduplication</jvmOptions>
         <environment>
             <foo>bar</foo>
