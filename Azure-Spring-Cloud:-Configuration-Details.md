@@ -9,7 +9,7 @@ deployment| false | DeploymentSettings
 Deployment level Property | Required | Type| Description
 ---|---|---|---
 cpu | false| int | cpu cores
-runtimeVersion| false | enum | The runtime version for spring cloud app, available values are `Java8` and `Java11`
+runtimeVersion| false | enum | The runtime version for spring cloud app, available values are `Java 8` and `Java 11`
 memoryInGB|  false| int | memory in GB
 jvmOptions|  false| string | jvm options
 instanceCount|  false| int | instance count
