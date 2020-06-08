@@ -15,8 +15,8 @@ Property | Required | Description
 `<httpProxyPort>` | false | Specifies an optional HTTP proxy port to connect to Azure through <br>The default value is **80**.
 `<localDebugConfig>` | false | The config string of debug options, you may visit [here](https://docs.oracle.com/javase/7/docs/technotes/guides/jpda/conninv.html) for more information. The default value is `transport=dt_socket,server=y,suspend=n,address=5005`;
 `<appInsightsKey>` | false | Specifies the instrumentation key of application insights which will bind to your function app.
-`<appInsightsInstance>` | false | Specifies the name of application insights which will bind to your function app, must be in the same resource group with function.
-`<disableAppInsights>` | false | Specifies whether to disable application insights for your function app, default value is **false**
+`<appInsightsInstance>` | false | Specifies the name of application insights which will bind to your function app, must be in the same resource group with function app.
+`<disableAppInsights>` | false | Specifies whether to disable application insights for your function app, default value is **false**.
 
 >*: This setting will be used to create a new Azure Functions if specified Azure Functions does not exist; if target Azure Functions already exists, this setting will be ignored.
 ### Supported Regions
