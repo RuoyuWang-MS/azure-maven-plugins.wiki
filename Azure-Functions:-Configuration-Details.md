@@ -17,6 +17,7 @@ Property | Required | Description
 `<appInsightsKey>` | false | Specifies the instrumentation key of application insights which will bind to your function app.
 `<appInsightsInstance>` | false | Specifies the name of application insights which will bind to your function app, must be in the same resource group with function app.
 `<disableAppInsights>` | false | Specifies whether to disable application insights for your function app, default value is **false**.
+`<deploymentSlot>` | false | Specifies deployment slot name and its configuration source when create or update deployment slots, refers [DeploymentSlot](#deployment-slot) for details
 
 >*: This setting will be used to create a new Azure Functions if specified Azure Functions does not exist; if target Azure Functions already exists, this setting will be ignored.
 ### Supported Regions
@@ -111,3 +112,20 @@ All valid deployment type are listed as below.
 - RUN_FROM_BLOB
 
 > Note: Both RUN_FROM_ZIP and RUN_FROM_BLOB are implement of [run from package](https://docs.microsoft.com/en-us/azure/azure-functions/run-functions-from-deployment-package), RUN_FROM_ZIP will deploy the artifact with ZIP deploy and set `WEBSITE_RUN_FROM_PACKAGE` to 1; RUN_FROM_BLOB will upload the artifact to blob storage and set `WEBSITE_RUN_FROM_PACKAGE` to correspond blob url.
+
+### Deployment Slot
+Azure Functions deployment slots allow your function app to run different instances called "slots", slots are different environments exposed via a publicly available endpoint. For details about deployment slot, please refer this [document](https://docs.microsoft.com/en-us/azure/azure-functions/functions-deployment-slots). 
+
+For maven plugin, we also provide deployment slot which could help you create a new deployment slot or updating the existing one, below is the configuration schema.
+
+Property | Required | Description
+---|---|---
+`<name>` | true | Specifies the deployment slot name
+`<configurationSource>` | false | Specifies the configuration source of new created deployment slot, could be `parent` or existing deployment slot name, default value is `parent`
+
+``` xml
+<deploymentSlot>
+    <name>demo-slot</name>
+    <configurationSource>parent</configurationSource>
+</deploymentSlot>
+```
