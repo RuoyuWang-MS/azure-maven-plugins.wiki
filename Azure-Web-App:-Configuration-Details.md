@@ -1,5 +1,5 @@
 ## `<javaVersion>`
-<b>The supported values for Web App on Linux are `Java 8`,`Java 11`.</b>
+<b>The supported values for Web App are `Java 8`,`Java 11`.</b>
 
 ## `<webContainer>`
 
@@ -12,7 +12,7 @@ Supported Value | Description
 `Tomcat 9.0` | Tomcat 9.0
 `Java SE` | Java SE 
 
-<b>The supported Value for web App on windows</b>
+<b>The supported Value for web App on Windows</b>
 
 Supported Value | Description
 ---|---
