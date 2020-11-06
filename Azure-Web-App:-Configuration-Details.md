@@ -1,24 +1,5 @@
 ## `<javaVersion>`
-<b>The supported values for Web App on Linux are `jre8`,`java11`.</b>
-
-<b>The supported values for Web App on Windows:</b>
-
- Supported Value | Description
----|---
-`1.7` | Java 7, Newest minor version
-`1.7.0_51` | Java 7, Update 51
-`1.7.0_71` | Java 7, Update 71
-`1.8` | Java 8, Newest minor version
-`1.8.0_25` | Java 8, Update 25
-`1.8.0_60` | Java 8, Update 60
-`1.8.0_73` | Java 8, Update 73
-`1.8.0_111` | Java 8, Update 111
-`1.8.0_92` | Azul's Zulu OpenJDK 8, Update 92
-`1.8.0_102` | Azul's Zulu OpenJDK 8, Update 102
-`11` | Java 11
-`11.0.2_ZULU` | Azul's Zulu OpenJDK 11
-> Note: It is recommended to ignore the minor version number so that the latest supported JVM will be used in your Web App.
-  
+<b>The supported values for Web App on Linux are `Java 8`,`Java 11`.</b>
 
 ## `<webContainer>`
 
@@ -26,10 +7,10 @@
 
 Supported Value | Description
 ---|---
-`tomcat 8.5` | Newest Tomcat 8.5
-`tomcat 9.0` | Tomcat 9.0
-`jre8` | Java SE 8
-`java11` | Java SE 11
+`Jbosseap 7.2` | Jboss EAP 7.2 (Only supported Java 8)
+`Tomcat 8.5` | Tomcat 8.5 (Default)
+`Tomcat 9.0` | Tomcat 9.0
+`Java SE` | Java SE 
 
 > Note: If the `<webcontainer>` is not configured, maven plugin will deploy your project to correspond Java SE runtime, 
 
@@ -37,19 +18,11 @@ Supported Value | Description
 
 Supported Value | Description
 ---|---
-`tomcat 7.0` | Newest Tomcat 7.0
-`tomcat 7.0.50` | Tomcat 7.0.50
-`tomcat 7.0.62` | Tomcat 7.0.62
-`tomcat 8.0` | Newest Tomcat 8.0
-`tomcat 8.0.23` | Tomcat 8.0.23
-`tomcat 8.5` | Newest Tomcat 8.5 (Default)
-`tomcat 8.5.6` | Tomcat 8.5.6
-`jetty 9.1` | Newest Jetty 9.1
-`jetty 9.1.0.20131115` | Jetty 9.1.0.v20131115
-`jetty 9.3` | Newest Jetty 9.3
-`jetty 9.3.13.20161014` | Jetty 9.3.13.v20161014
-`java 8` | Java SE 8
-`java 11` | Java SE 11
+`Tomcat 7.0` | Tomcat 7.0
+`Tomcat 8.0` | Tomcat 8.0
+`Tomcat 8.5` | Tomcat 8.5 (Default)
+`Tomcat 9.0` | Tomcat 9.0
+`Java SE` | Java SE 
 
 > Note1: It is recommended to ignore the minor version number so that the latest supported web container will be used in your Web App.
 
