@@ -12,8 +12,6 @@ Supported Value | Description
 `Tomcat 9.0` | Tomcat 9.0
 `Java SE` | Java SE 
 
-> Note: If the `<webcontainer>` is not configured, maven plugin will deploy your project to correspond Java SE runtime, 
-
 <b>The supported Value for web App on windows</b>
 
 Supported Value | Description
@@ -24,7 +22,7 @@ Supported Value | Description
 `Tomcat 9.0` | Tomcat 9.0
 `Java SE` | Java SE 
 
-> Note1: It is recommended to ignore the minor version number so that the latest supported web container will be used in your Web App.
+> Note: If the `<webcontainer>` is not configured, maven plugin will deploy your project to correspond Java SE runtime, 
 
 ## `<resource>`
 Property | Description
