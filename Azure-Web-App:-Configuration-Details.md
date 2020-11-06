@@ -7,7 +7,7 @@
 
 Supported Value | Description
 ---|---
-`Jbosseap 7.2` | Jboss EAP 7.2 (Only supported Java 8)
+`Jbosseap 7.2` | Jboss EAP 7.2 (Only support Java 8)
 `Tomcat 8.5` | Tomcat 8.5 (Default)
 `Tomcat 9.0` | Tomcat 9.0
 `Java SE` | Java SE 
