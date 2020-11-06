@@ -29,14 +29,13 @@ The following configuration is applicable for below scenario:
             <plugin>
                <groupId>com.microsoft.azure</groupId>
                <artifactId>azure-webapp-maven-plugin</artifactId>
-               <version>1.9.0</version>
+               <version>1.12.0</version>
                <configuration>
-                  <schemaVersion>V2</schemaVersion>
                   <!-- Reference <serverId> in Maven's settings.xml to authenticate with Azure -->
-                  <authentication>
+                  <auth>
                     <serverId>${AZURE_AUTH}</serverId>
-                  </authentication>
-                  
+                  </auth>
+
                   <!-- Web App information -->
                   <resourceGroup>${RESOURCEGROUP_NAME}</resourceGroup>
                   <appName>${WEBAPP_NAME}</appName>
@@ -46,12 +45,12 @@ The following configuration is applicable for below scenario:
                   <runtime>
                     <os>Linux</os>
                       <!-- for now only jre8 is supported for <javaVersion> of linux web app-->
-                      <javaVersion>jre8</javaVersion>
-                      <webContainer>tomcat 8.5</webContainer>
+                      <javaVersion>Java 8</javaVersion>
+                      <webContainer>Tomcat 8.5</webContainer>
                     </runtime>
                   <appSettings>
                      <property>
-                     <!-- Tell Azure which port you want to use, required for springboot 
+                     <!-- Tell Azure which port you want to use, required for springboot
                         jar applications -->
                         <name>PORT</name>
                         <value>8081</value>
@@ -67,7 +66,6 @@ The following configuration is applicable for below scenario:
                     <resources>
                       <resource>
                         <directory>${project.basedir}/target</directory>
-                        <targetPath>${project.build.finalName}</targetPath>
                         <includes>
                           <include>*.war</include>
                         </includes>
@@ -101,24 +99,24 @@ The following configuration is applicable for below scenario:
             <plugin>
                <groupId>com.microsoft.azure</groupId>
                <artifactId>azure-webapp-maven-plugin</artifactId>
-               <version>1.9.0</version>
+               <version>1.12.0</version>
                <configuration>
-                  <schemaVersion>V2</schemaVersion>
                   <!-- Reference <serverId> in Maven's settings.xml to authenticate with Azure -->
-                  <authentication>
+                  <auth>
                     <serverId>${AZURE_AUTH}</serverId>
-                  </authentication>
-                  
+                  </auth>
+
                   <!-- Web App information -->
                   <resourceGroup>${RESOURCEGROUP_NAME}</resourceGroup>
                   <appName>${WEBAPP_NAME}</appName>
                   <region>westeurope</region>
                   <pricingTier>P1V2</pricingTier>
-                  
+
                   <!-- Java Runtime Stack for Web App on Windows-->
                   <runtime>
                     <os>Linux</os>
-                    <javaVersion>jre8</javaVersion>
+                    <javaVersion>Java 8</javaVersion>
+                    <webContainer>Java SE</webContainer>
                   </runtime>
                   <!-- Deployment settings -->
                   <deployment>
@@ -131,17 +129,13 @@ The following configuration is applicable for below scenario:
                       </resource>
                     </resources>
                   </deployment>
-                  
-                  <!-- This is to make sure the jar file can be released at the server side -->
-                  <stopAppDuringDeployment>true</stopAppDuringDeployment>
-
                </configuration>
             </plugin>
             ...
          </plugins>
       </build>
    </project>
-   ```   
+   ```
 
 
 <a name="windows-tomcat-war-deployment-v2"></a>
@@ -163,14 +157,13 @@ The following configuration is applicable for below scenario:
             <plugin>
                <groupId>com.microsoft.azure</groupId>
                <artifactId>azure-webapp-maven-plugin</artifactId>
-               <version>1.9.0</version>
+               <version>1.12.0</version>
                <configuration>
-                  <schemaVersion>V2</schemaVersion>
                   <!-- Reference <serverId> in Maven's settings.xml to authenticate with Azure -->
-                  <authentication>
+                  <auth>
                     <serverId>${AZURE_AUTH}</serverId>
-                  </authentication>
-                  
+                  </auth>
+
                   <!-- Web App information -->
                   <resourceGroup>${RESOURCEGROUP_NAME}</resourceGroup>
                   <appName>${WEBAPP_NAME}</appName>
@@ -180,15 +173,14 @@ The following configuration is applicable for below scenario:
                   <!-- Java Runtime Stack for Web App on Windows-->
                   <runtime>
                     <os>Windows</os>
-                    <javaVersion>1.8</javaVersion>
-                    <webContainer>tomcat 8.5</webContainer>
+                    <javaVersion>Java 8</javaVersion>
+                    <webContainer>Tomcat 8.5</webContainer>
                   </runtime>
                   <!-- Deployment settings -->
                   <deployment>
                     <resources>
                       <resource>
                         <directory>${project.basedir}/target</directory>
-                        <targetPath>${project.build.finalName}</targetPath>
                         <includes>
                           <include>*.war</include>
                         </includes>
@@ -206,7 +198,7 @@ The following configuration is applicable for below scenario:
 <a name="web-app-for-containers-public-docker-v2"></a>
 ## Web App for Containers with public DockerHub container image
 The following configuration is applicable for below scenario:
-- Reference `${azure.auth.filePath}` in Maven's `settings.xml` to authenticate with Azure
+- Reference `<serverId>` in Maven's `settings.xml` to authenticate with Azure
 - Web App for Containers
 - Use public DockerHub image `springio/gs-spring-boot-docker:latest` as runtime stack
 - Add Application Settings to your Web App
@@ -219,21 +211,20 @@ The following configuration is applicable for below scenario:
             <plugin>
                <groupId>com.microsoft.azure</groupId>
                <artifactId>azure-webapp-maven-plugin</artifactId>
-               <version>1.9.0</version>
+               <version>1.12.0</version>
                <configuration>
-                  <schemaVersion>V2</schemaVersion>
-                  <!-- Reference ${azure.auth.filePath} from Maven's settings.xml to authenticate with Azure -->
-                  <authentication>
-                    <file>${azure.auth.filePath}</file>
-                  </authentication>
-                  
+                  <!-- Reference "azure-auth" from Maven's settings.xml to authenticate with Azure -->
+                  <auth>
+                    <serverId>azure-auth</serverId>
+                </auth>
+
                   <!-- Web App information -->
                   <resourceGroup>${RESOURCEGROUP_NAME}</resourceGroup>
                   <appName>${WEBAPP_NAME}</appName>
-                  
+
                   <region>westeurope</region>
                   <pricingTier>P1V2</pricingTier>
-                  
+
                   <!-- Runtime Stack specified by Docker container image -->
                   <runtime>
                     <os>Docker</os>
@@ -265,9 +256,9 @@ The following configuration is applicable for below scenario:
             <plugin>
                <groupId>com.microsoft.azure</groupId>
                <artifactId>azure-webapp-maven-plugin</artifactId>
-               <version>1.9.0</version>
+               <version>1.12.0</version>
                <configuration>
-                  
+
                   <!-- Web App information -->
                   <resourceGroup>${RESOURCEGROUP_NAME}</resourceGroup>
                   <appName>${WEBAPP_NAME}</appName>
@@ -275,9 +266,23 @@ The following configuration is applicable for below scenario:
                   <!-- Deploy Web App to the existing App Service Plan -->
                   <appServicePlanResourceGroup>${PLAN_RESOURCEGROUP_NAME}</appServicePlanResourceGroup>
                   <appServicePlanName>${PLAN_NAME}</appServicePlanName>
-                  
+
                   <!-- Java Runtime Stack for Web App on Linux-->
-                  <linuxRuntime>tomcat 8.5-jre8</linuxRuntime>
+                  <runtime>
+                    <os>Linux</os>
+                    <javaVersion>Java 8</javaVersion>
+                    <webContainer>Tomcat 8.5</webContainer>
+                  </runtime>
+                  <deployment>
+                    <resources>
+                      <resource>
+                        <directory>${project.basedir}/target</directory>
+                        <includes>
+                          <include>*.war</include>
+                        </includes>
+                      </resource>
+                    </resources>
+                  </deployment>
                </configuration>
             </plugin>
             ...
@@ -285,12 +290,12 @@ The following configuration is applicable for below scenario:
       </build>
    </project>
    ```
-   
+
 <a name = "web-application-to-deployment-slot"></a>
 ## Deploy to Web App Deployment Slot
 The following configuration is applicable for below scenario:
 
-- Reference `<serverId>` in Maven's `settings.xml` to authenticate with Azure
+- Auth use service principle
 - Web App on Linux
 - Use Java 8 and Tomcat 8.5
 - Use **WAR** deployment to deploy war file to context path `/${project.build.finalName}` in your Web App server
@@ -304,27 +309,42 @@ The following configuration is applicable for below scenario:
             <plugin>
                 <groupId>com.microsoft.azure</groupId>
                 <artifactId>azure-webapp-maven-plugin</artifactId>
-                <version>1.9.0</version>
+                <version>1.12.0</version>
                 <configuration>
-                    <authentication>
-                        <serverId>${AZURE_AUTH}</serverId>
-                    </authentication>
-                    
+                     <auth>
+                        <client>xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx</client>
+                        <tenant>72f988bf-86f1-41af-91ab-2d7cd011db47</tenant>
+                        <key>yyyyyyyy-yyyy-yyyy-yyyy-yyyyyyyyyyyy</key>
+                        <environment>AZURE</environment>
+                    </auth>
+
                     <!-- Web App information -->
                     <resourceGroup>${RESOURCEGROUP_NAME}</resourceGroup>
                     <appName>${WEBAPP_NAME}</appName>
 
                     <!-- Deployment Slot Setting -->
-                    <deploymentSlotSetting>
+                    <deploymentSlot>
                         <name>${SLOT_NAME}</name>
                         <configurationSource>parent</configurationSource>
-                    </deploymentSlotSetting>
-                    
+                    </deploymentSlot>
+
                     <!-- Java Runtime Stack for Web App on Linux-->
-                    <linuxRuntime>tomcat 8.5-jre8</linuxRuntime>
-                    
-                    <!-- War Deploy -->
-                    <deploymentType>war</deploymentType>
+                    <runtime>
+                        <os>Linux</os>
+                        <javaVersion>Java 8</javaVersion>
+                        <webContainer>Tomcat 8.5</webContainer>
+                    </runtime>
+
+                    <deployment>
+                    <resources>
+                      <resource>
+                        <directory>${project.basedir}/target</directory>
+                        <includes>
+                          <include>*.war</include>
+                        </includes>
+                      </resource>
+                    </resources>
+                  </deployment>
                 </configuration>
             </plugin>
         </plugins>
