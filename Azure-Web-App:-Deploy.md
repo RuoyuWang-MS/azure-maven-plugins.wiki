@@ -30,8 +30,8 @@
     <configuration>        
         <runtime>
             <os>Linux</os>
-            <javaVersion>jre8</javaVersion>
-            <webContainer></webContainer>
+            <javaVersion>Java 8</javaVersion>
+            <webContainer>Java SE</webContainer>
         </runtime>        
     </configuration>
     ```
@@ -49,8 +49,7 @@
     ```
 - <a name=deploymentsetting></a> Deployment settings
 
-    Users don't need to care about the deployment type in v2 configuration.
-    Just configure the resources to deploy to the Web App.
+    Configure the resources to deploy to the Web App.
 
     It will use the [zip deploy](https://github.com/projectkudu/kudu/wiki/Deploying-from-a-zip-file) for fast and easy deploy.
     But if the artifact(s) are war package(s), [war deploy](https://github.com/projectkudu/kudu/wiki/Deploying-WAR-files-using-wardeploy) will be used.
