@@ -7,7 +7,7 @@ All the Azure Maven/Gradle plugins share the same authentication logic. You can 
 1. [Managed Identity](#managed-identity) (for Azure hosting compute resource only)
 1. [Azure CLI](#azure-cli) (Recommended for developer)
 1. [VSCode](#vscode)
-1. [Visual Studio](#visualstudio)
+1. [Visual Studio](#visual-studio)
 1. [OAuth2](#oauth2) (A browser is required)
 1. [Device Code](#device-code)
 1. [Maven Login](#maven-plugin-for-azure-account) (Deprecating, may will not be support in future release)
