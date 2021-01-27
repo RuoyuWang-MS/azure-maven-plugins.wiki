@@ -1,5 +1,6 @@
 - [Home](https://github.com/microsoft/azure-maven-plugins/wiki)
 - [Authentication](https://github.com/microsoft/azure-maven-plugins/wiki/Authentication)
+- [Proxy](https://github.com/microsoft/azure-maven-plugins/wiki/Proxy)
 - [Common Configurations](https://github.com/microsoft/azure-maven-plugins/wiki/Common-Configuration)
 - [Maven Plugin for Azure Web Apps](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Web-App)
     - Quickstarts
