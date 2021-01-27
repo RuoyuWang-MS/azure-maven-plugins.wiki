@@ -162,7 +162,7 @@ Install the [VSCode Account Plugin](https://marketplace.visualstudio.com/items?i
 - Follow the web page to finish the login process
 - If you have multiple subscriptions,  you can do the following steps to select a target subscription: Open VSCode,press `F1` and type in 'Azure: Select Subscriptions', mark the target subscription and click on the `OK` button at the right corner of the VSCode prompt.  
 
-<img src="./images/vscode-sign-in.png" alt="VS code sign-in">
+<img src="https://user-images.githubusercontent.com/17075863/105953025-74caf980-60ad-11eb-9924-a15b5f217cb3.png" alt="VS code sign-in">
 
 ### Visual Studio
 Install the [Visual Studio](https://docs.microsoft.com/en-us/visualstudio/install/install-visual-studio), open Visual Studio, choose `File -> Account Settings...`, at the account page, click the `All Accounts + Add -> Microsoft account` to sign in at Visual Studio side.
