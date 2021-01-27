@@ -167,7 +167,7 @@ Install the [VSCode Account Plugin](https://marketplace.visualstudio.com/items?i
 ### Visual Studio
 Install the [Visual Studio](https://docs.microsoft.com/en-us/visualstudio/install/install-visual-studio), open Visual Studio, choose `File -> Account Settings...`, at the account page, click the `All Accounts + Add -> Microsoft account` to sign in at Visual Studio side.
 
-<img src="./images/vs2019-account-settings.png" alt="VS account-settings">
+<img src="https://user-images.githubusercontent.com/17075863/105952916-42b99780-60ad-11eb-86ed-dceaa6daa7e7.png" alt="VS account-settings">
 
 ## OAuth2
 If you are not in azure environment(cloud shell, managed identity), and you have no above tools installed, and you have a browser, you can use this auth type, it will open the browser for the login page, you can then continue the sign-in process through the web page.
