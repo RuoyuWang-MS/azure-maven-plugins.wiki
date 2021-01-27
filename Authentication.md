@@ -3,7 +3,7 @@
 ## Overview
 All the Azure Maven/Gradle plugins share the same authentication logic. You can use either one of authentication in the bellowing:
 1. [Service Principles in plugin configuration](#service-principles-in-plugin-configuration)
-1. [Service Principles in settings.xml](#service-principles-in-settings.xml) (for Maven use only)
+1. [Service Principles in settings.xml](#service-principles-in-settingsxml) (for Maven use only)
 1. [Managed Identity](#managed-identity) (for Azure hosting compute resource only)
 1. [Azure CLI](#azure-cli) (Recommended for developer)
 1. [VSCode](#vscode)
