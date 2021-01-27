@@ -10,7 +10,7 @@ All the Azure Maven/Gradle plugins share the same authentication logic. You can 
 1. [Visual Studio](#visual-studio)
 1. [OAuth2](#oauth2) (A browser is required)
 1. [Device Code](#device-code)
-1. [Maven Login](#maven-plugin-for-azure-account) (Deprecating, may will not be support in future release)
+1. [Maven Login](#maven-plugin-for-azure-account) (Deprecating, may will not be supportted in future release)
 
 The authentication information is supposed to be at \<auth\> selection at top level of plugin configuration, here are two sample configurations for Azure functions plugins(maven and gradle):
 
