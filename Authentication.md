@@ -1,63 +1,122 @@
 ## Authentication
-All the Azure Maven plugins share the same authentication logic. There are 4 authentication methods by priority order:
+
+## Overview
+All the Azure Maven/Gradle plugins share the same authentication logic. You can use either one of authentication in the bellowing:
 1. [Service Principles in plugin configuration](#service-principles-in-plugin-configuration)
-1. [Service Principles in settings.xml](#service-principles-in-settings.xml) (Recommended for production use)
-1. [Maven Plugin for Azure Account](#maven-plugin-for-azure-account) (Default if no other method are used)
-1. [Azure CLI](#azure-cli)
+1. [Service Principles in settings.xml](#service-principles-in-settings.xml) (for Maven use only)
+1. [Managed Identity](#managed-identity) (for Azure hosting compute resource only)
+1. [Azure CLI](#azure-cli) (Recommended for developer)
+1. [VSCode](#vscode)
+1. [Visual Studio](#visualstudio)
+1. [OAuth2](#oauth2) (A browser is required)
+1. [Device Code](#devicelogin)
+1. [Maven Login](#maven-plugin-for-azure-account) (Deprecating, may will not be support in future release)
 
-For example, if you have not only Service Principles configured in your plugin configuration, but also Azure CLI installed and logged in, the Azure Maven plugins will use the Service Principles in your plugin configuration.
+The authentication information is supposed to be at \<auth\> selection at top level of plugin configuration, here are two sample configurations for Azure functions plugins(maven and gradle):
 
-If no credential found, Azure Maven plugins will automatically log you in with the third method like OAuth or DeviceLogin provided by Maven Plugin for Azure Account.
+####  Sample Configuration 1
+```xml
+<plugin>
+    <groupId>com.microsoft.azure</groupId>
+    <artifactId>azure-functions-maven-plugin</artifactId>
+    <version>${azure.functions.maven.plugin.version}</version>
+    <configuration>
+        <auth>
+            <type>service_principal</type>
+            <client>xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx</client>
+            <tenant>yyyyyyyy-yyyy-yyyy-yyyy-yyyyyyyyyyyy</tenant>
+            <key>zzzzzzzz-zzzz-zzzz-zzzz-zzzzzzzzzzzz</key>
+            <environment>azure</environment>
+        </auth>
+        <!-- function app name -->
+        <appName>${azure}</appName>
+        ...
+    </configuration>
+</plugin>
+```
 
-### AuthType (since Web App 1.9.0)
-You can specify which authentication method to use with `<authType>` in Maven configuration, the default value is **auto**, and here are all the valid values
+####  Sample Configuration 2
+```groovy
+
+
+azurefunctions {
+    resourceGroup = 'my-resource-group'
+    appName = 'my-functions-sample1'
+    // ...
+    authentication {
+        type = "service_principal"
+        environment=  "azure"
+        client = "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx"
+        tenant = "yyyyyyyy-yyyy-yyyy-yyyy-yyyyyyyyyyyy"
+        key = "zzzzzzzz-zzzz-zzzz-zzzz-zzzzzzzzzzzz"
+    }
+}
+
+```
+
+### AuthType
+You can specify which authentication method to use with `<type>` in `<auth>` configuration, the default value is **auto**, and here are all valid values:
 - service_principal
     * Will use credential specified in plugin configuration or Maven settings.xml, this is also the first priority authentication method in `auto`
-- azure_auth_maven_plugin
-    * Will use credential provided by Azure Auth Maven Plugin, it will first consume existing secret files, and will guide you login with OAuth or Device Login if you hadn't authenticated with Auth Maven Plugin before. 
+- managed_identity
+    * Will use the system managed credential managed by azure, see this [link](https://github.com/Azure/azure-sdk-for-java/wiki/Set-up-Your-Environment-for-Authentication#enable-managed-identity-for-azure-resources) to enable system managed identity(don't forget to add role assignment for you managed identity) 
 - azure_cli
     * Will use credential provided by Azure CLI, this could also be used in Azure Cloud Shell.
+- vscode
+    * Will use credential provided by [Azure Account extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode.azure-account).
+- visual_studio
+    * Will use credential provided by Visual Studio, click the 'File -> Account Settings...' to see account information.
+- oauth2
+    * Will use credential provided by oauth2, a browser will be opened, you need to follow the page to follow the login process. 
+- device_code
+    * Very similar to oauth2, it provides you a login-code together with an url, you need to open a browser at any machine and fill-in the login-code, then you can follow the page to follow to finish the login process on the web page.
+- azure_auth_maven_plugin
+    * Will use credential provided by [Azure Auth Maven Plugin](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Maven-Plugin:-Login), it will first consume existing secret files, and will guide you login with OAuth or Device Login if you hadn't authenticated with Auth Maven Plugin before.
 - auto
-    * Will try all the auth methods in the following sequence: service_principal, azure_auth_maven_plugin(existing secret files), azure_cli, azure_auth_maven_plugin
+    * The default auth type, it will try all the auth methods in the following sequence: service_principal, managed_identity, azure_cli, vscode, visual_studio, oauth2, device_code, azure_auth_maven_plugin
 
-> Maven plugin will only try the specific authentication method(except `auto`) if `<AuthType>` is set in configuration. 
+> If you need to connect to non-global azure cloud, you need to set the `<environment>` explicitly in \<auth\> selection for service_principal, managed_identity, oauth2, device_code methods.
 
 ### Service Principles in plugin configuration
 Follow the instructions in [Create the service principal](https://docs.microsoft.com/cli/azure/create-an-azure-service-principal-azure-cli#create-the-service-principal) to create a service principal which will be used to authenticate with Azure.
 
-Use service principals in \<configuration> section of azure plugins like *azure-spring-cloud-maven-plugin* in `pom.xml`, for example:
+```cmd
+    az ad sp create-for-rbac -n <your-application-name>
+```
+
+Use service principals in \<configuration> section of azure plugins like *azure-xxx-maven-plugin* in `pom.xml`, for example:
 ```xml
 <configuration>
-    <auth>            
-        <client>df4d03fa-135b-4b7b-932d-2f2ba6449792</client>
-        <tenant>72f988bf-86f1-41af-91ab-2d7cd011db47</tenant>
-        <key>xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx</key>
-        <environment>AZURE</environment>
+    <auth>
+        <client>xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx</client>
+        <tenant>yyyyyyyy-yyyy-yyyy-yyyy-yyyyyyyyyyyy</tenant>
+        <key>zzzzzzzz-zzzz-zzzz-zzzz-zzzzzzzzzzzz</key>
+        <environment>azure</environment>
     </auth>
 </configuration>
 ```
 Where the values for the configuration properties are listed in the following table:
-   
-   Property | Required | Description
+
+Property | Required | Description
    ---|---|---
-   client | true | Specifies the Client ID of your service principal.
-   tenant | true | Specifies the Tenant ID of your service principal.
-   key | false | Specifies the password if your service principal uses password authentication.
-   certificate | false | Specifies the absolute path of your certificate if your service principal uses certificate authentication.<br>**Note**: Only PKCS12 certificates are supported.
-   certificatePassword | false | Specifies the password for your certificate, if there is any.
-   environment | false | Specifies the target Azure cloud environment; the default value is **AZURE**.<br>The possible values are: <br>- `AZURE`<br>- `AZURE_CHINA`<br>- `AZURE_GERMANY`<br>- `AZURE_US_GOVERNMENT`
+client | true | Specifies the Client ID of your service principal.
+tenant | true | Specifies the Tenant ID of your service principal.
+key | false | Specifies the password if your service principal uses password authentication.
+certificate | false | Specifies the absolute path of your certificate if your service principal uses certificate authentication.<br>**Note**: Only PKCS12 certificates are supported.
+certificatePassword | false | Specifies the password for your certificate, if there is any.
+environment | false | Specifies the target Azure cloud environment; the default value is **azure**.<br>The possible values are: <br>- `azure`<br>- `azure_china`<br>- `azure_germany`<br>- `azure_us_government`
 
 ### Service Principles in settings.xml
 It is recommended to store Service Principals above in Maven `settings.xml`. You can use *client* and *key*(alternatively you can use *certificate* and *certificatePassword*), you can use maven to protect the *key* and *certificatePassword*, in the following sample, the *key* is encrypted by maven.
 
 ```xml
 <server>
-   <id>azure-auth</id>
+   <id>azure-sp-auth1</id>
    <configuration>
-       <client>df4d03fa-135b-4b7b-932d-2f2ba6449792</client>
-       <tenant>72f988bf-86f1-41af-91ab-2d7cd011db47</tenant>
-       <key>{FK5V3AXt9j...dq4g==}</key>
-       <environment>AZURE</environment>
+       <client>xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx</client>
+       <tenant>yyyyyyyy-yyyy-yyyy-yyyy-yyyyyyyyyyyy</tenant>
+       <key>{abcdefg...hijk==}</key>
+       <environment>azure</environment>
    </configuration>
 </server>
 ```
@@ -71,48 +130,50 @@ in *pom.xml*, the server id is referenced in *serverId*(please be aware that the
 ```xml
 <configuration>
      <auth>
-         <serverId>azure-auth</serverId>
+         <type>service_principal</type>
+         <serverId>azure-sp-auth1</serverId>
       </auth>
 </configuration>
 ```
 
-> Note:  <br>If you specify both `<serverId>` and other configurations like `<client>` and `<tenant>` in last chapter,  only `<serverId>` will be used, you may be reported by an error if you specified a wrong serverId.
+> Note:  <br>If you specify both `<serverId>` and other configurations like `<client>` and `<tenant>` in last chapter,  only `<serverId>` will be used, you may be shown an error if you specified a wrong serverId.
 >        <br>In `pom.xml`, you can not use maven encrypted values.
 
-### Maven Plugin for Azure Account
-This method use `azure:login` maven goal from azure-maven-plugin. Check [here](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Maven-Plugin) for details.
-
-It will detect whether a browser is available and open the browser or print a device-login url/code, you can continue the sign-in process through the browser or device-login url. After login, it is strongly recommended to set the default subscription through the azure:select-subscription goal if you have multiple subscriptions, otherwise the first subscription will be taken as the default subscription. After you login success, an authentication refresh token is generated by Azure and stored at `$HOME/.azure/azure-login.json`, please protect that file.
 
 ### Azure CLI
-   Install the Azure CLI 2.0 by following the instructions in the [Install Azure CLI 2.0](https://docs.microsoft.com/cli/azure/install-azure-cli) article.
-   - Run the following commands to log into your Azure subscription：
+Install the Azure CLI 2.0 by following the instructions in the [Install Azure CLI 2.0](https://docs.microsoft.com/cli/azure/install-azure-cli) article.
+- Run the following commands to log into your Azure subscription：
 ```
     $ az login
     $ az account set --subscription <put your subscription guid here>
 ```
-This will create credential files under `$HOME/.azure/` that Azure Maven plugins will automatically consume if no any other credentials provided, or you may specify to use Azure CLI credential with following configuration
+This will create credential files under `$HOME/.azure/` that Azure Maven plugins will leverage it with very high priority, you can specify to use Azure CLI credential explicitly with following configuration
 
 ```xml
 <configuration>
-     <authType>azure_cli</authType>
+     <auth><type>azure_cli</type></auth>
 </configuration>
 ```
 
-## Subscription
-Please specific which subscription to use if you have multi subscription in your Azure account,here are the methods to set subscription in priority order.
-1. Set `<subscriptionId>` in maven configuration, this could be used for all auth methods.
 
+### VSCode
+Install the [VSCode Account Plugin](https://marketplace.visualstudio.com/items?itemName=ms-vscode.azure-account) in VSCode.
+- Open VSCode, press `F1` and type in 'Azure: Sign in', and press ENTER.
+- Follow the web page to finish the login process
+- If you have multiple subscriptions,  you can do the following steps to select a target subscription: Open VSCode,press `F1` and type in 'Azure: Select Subscriptions', mark the target subscription and click on the `OK` button at the right corner of the VSCode prompt.  
 
-    ```
-    <configuration>
-    ...
-        <subscriptionId>${YOUR_SUBSCRIPTION_ID}</subscriptionId>
-    ...
-    </configuration>
-    ```
-2. Set default subscription of correspond auth methods
-    - Azure CLI : you could use `az account set -s <subscriptionId>` to set the subscription of azure cli.
-    - Maven Plugin for Azure Account : you could use `mvn azure:select-subscripion` to set the default subscription for azure maven plugin.
-3. If none of above method applied, Maven plugins will use the first subscription returned by Azure as the subscription, and a warning message will be shown in this case.
-> Subscription is required for azure resource management and exception will be thrown if no available subscription is founded in current account, you may start a free account [here](https://azure.microsoft.com/en-us/free/)
+<img src="./images/vscode-sign-in.png" alt="VS code sign-in">
+
+### Visual Studio
+Install the [Visual Studio](https://docs.microsoft.com/en-us/visualstudio/install/install-visual-studio), open Visual Studio, choose `File -> Account Settings...`, at the account page, click the `All Accounts + Add -> Microsoft account` to sign in at Visual Studio side.
+
+<img src="./images/vs2019-account-settings.png" alt="VS account-settings">
+
+## OAuth2
+If you are not in azure environment(cloud shell, managed identity), and you have no above tools installed, and you have a browser, you can use this auth type, it will open the browser for the login page, you can then continue the sign-in process through the web page.
+
+## Device Code
+If you are not in azure environment(cloud shell, managed identity), and you have no above tools installed, and you don't have a browser installed, you can use this auth type, it will open the browser for the login page, you can then continue the sign-in process through the web page.
+
+### Maven Plugin for Azure Account
+This method use `azure:login` maven goal from azure-maven-plugin. Check [here](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Maven-Plugin) for details.
