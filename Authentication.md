@@ -53,6 +53,7 @@ azurefunctions {
 }
 
 ```
+> You need to update the plugin to recent versions to get full support of all auth types.
 
 ### AuthType
 You can specify which authentication method to use with `<type>` in `<auth>` configuration, the default value is **auto**, and here are all valid values:
