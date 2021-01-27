@@ -1,7 +1,8 @@
 ## Authentication
 
 ## Overview
-All the Azure Maven/Gradle plugins share the same authentication logic. You can use either one of authentication in the bellowing:
+All the Azure Maven/Gradle plugins share the same authentication logic. You can use either one of authentication in the bellowing, if you don't specify any authentication configuration in `<auth>` section, the plugin will try all the auth methods one by one.
+
 1. [Service Principles in plugin configuration](#service-principles-in-plugin-configuration)
 1. [Service Principles in settings.xml](#service-principles-in-settingsxml) (for Maven use only)
 1. [Managed Identity](#managed-identity) (for Azure hosting compute resource only)
