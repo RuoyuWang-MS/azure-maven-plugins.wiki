@@ -13,7 +13,7 @@
     - [Samples](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Web-App:-Samples)
 - [Maven Plugin for Azure Functions](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Functions)
     - Quickstarts
-        - [HTTP Trigger](https://docs.microsoft.com/azure/azure-functions/functions-create-first-azure-function-azure-cli?pivots=programming-language-java)
+        - [HTTP Trigger](https://docs.microsoft.com/en-us/azure/azure-functions/create-first-function-cli-java?tabs=bash%2Cazure-cli%2Cbrowser)
     - [Archetype](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Functions:-Archetype)
     - Goals
         - [Package](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Functions:-Package)
