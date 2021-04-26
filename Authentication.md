@@ -79,6 +79,9 @@ You can specify which authentication method to use with `<type>` in `<auth>` con
 
 > If you need to connect to non-global azure cloud, you need to set the `<environment>` explicitly in \<auth\> selection for service_principal, managed_identity, oauth2, device_code methods.
 
+
+> Note: for older version of azure maven plugins(azure webapp maven plugin(before 1.13.0) and azure functions maven plugin(before 1.11.0) and azure spring cloud plugin(before 1.5.0), the <auth><type> might not work, you need to use <authType> to replace the whole <auth> configuration
+
 ### Service Principles in plugin configuration
 Follow the instructions in [Create the service principal](https://docs.microsoft.com/cli/azure/create-an-azure-service-principal-azure-cli#create-the-service-principal) to create a service principal which will be used to authenticate with Azure.
 
@@ -107,6 +110,7 @@ key | false | Specifies the password if your service principal uses password aut
 certificate | false | Specifies the absolute path of your certificate if your service principal uses certificate authentication.<br>**Note**: Only PKCS12 certificates are supported.
 certificatePassword | false | Specifies the password for your certificate, if there is any.
 environment | false | Specifies the target Azure cloud environment; the default value is **azure**.<br>The possible values are: <br>- `azure`<br>- `azure_china`<br>- `azure_germany`<br>- `azure_us_government`
+
 
 ### Service Principles in settings.xml
 It is recommended to store Service Principals above in Maven `settings.xml`. You can use *client* and *key*(alternatively you can use *certificate* and *certificatePassword*), you can use maven to protect the *key* and *certificatePassword*, in the following sample, the *key* is encrypted by maven.
