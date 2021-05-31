@@ -27,16 +27,19 @@ Supported Value | Description
 ## `<resource>`
 Property | Description
 ---|---
+`type` | Specifies where the resource type of the files to be deployed, eg: jar, war, ear, lib, static, startup.
 `directory` | Specifies where the resources are stored.
 `targetPath` | Specifies the target path where the resources will be deployed to.
 `includes` | A list of patterns to include, e.g. `**/*.war`.
 `excludes` | A list of patterns to exclude, e.g. `**/*.xml`.
 
-> Note1: By default, the `<targetPath>` is relative to the `/site/wwwroot/` folder except one case: it is relative to the
-`/site/wwwroot/webapps` when you deploy the war package.
+> Note1: If `<type>` and `<targetPath>` are not specified, the *targetPath* is */home/site/wwwroot*(or `d:\home\site\wwwroot`) by default.
 
-> Note2: If `<targetPath>` is started with '/', then `<targetPath>` will be regarded as a absolute path, you could deploy external resources to folders outside `wwwroot` in this method
+> Note2: If `<type>` is not specified and `<targetPath>` is started with '/', then `<targetPath>` will be regarded as a absolute path, you could deploy external resources to folders outside `wwwroot` in this method
 
+> Note3: If `<type>` is specified, the `<targetPath>` is relative to the default path regard to `<type>`, for most types the default target path is `/home/site/wwwroot/` or `d:\home\site\wwwroot`, eg: if `<type>` is *lib*, the default *targetPath* is */home/site/libs*(or `d:\home\site\libs`);
+if `<type>` is *static*, the default *targetPath* is */home/site/wwwroot*(or `d:\home\site\wwwroot`);
+if `<type>` is *startup*, you shall not configure *targetPath*, as it is hard-coded to `/home/site/scripts/startup.sh` (or `d:\home\site\scripts\startup.cmd`)
 
 ## `<region>`
 Some valid regions are listed as below. All valid regions please refer to [Azure Region Availability](https://azure.microsoft.com/en-us/global-infrastructure/services/?regions=all&products=app-service).
