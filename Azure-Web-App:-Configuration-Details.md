@@ -8,6 +8,7 @@
 Supported Value | Description
 ---|---
 `Jbosseap 7.2` | Jboss EAP 7.2 (Only support Java 8)
+`Jbosseap 7` | Jboss EAP 7
 `Tomcat 8.5` | Tomcat 8.5 (Default)
 `Tomcat 9.0` | Tomcat 9.0
 `Java SE` | Java SE 
@@ -53,5 +54,8 @@ Some valid pricing tiers are listed as below. All valid pricing tiers please ref
 - `F1` (Windows Only)
 - `P1V2`
 - `P2V2`
+- `P1V3`
+- `P2V3`
+- `P3V3`
 
 > Note: Pricing tier selected should support the 'AlwaysOn' setting for deployment to succeed.
