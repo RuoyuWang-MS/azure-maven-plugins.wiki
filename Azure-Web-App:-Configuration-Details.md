@@ -51,7 +51,7 @@ Some valid regions are listed as below. All valid regions please refer to [Azure
 
 ## `<pricingTier>`
 Some valid pricing tiers are listed as below. All valid pricing tiers please refer to [Azure App Service Plan Pricing](https://azure.microsoft.com/en-us/pricing/details/app-service/).
-- `F1` (Windows Only)
+- `F1`
 - `P1V2`
 - `P2V2`
 - `P3V2`
