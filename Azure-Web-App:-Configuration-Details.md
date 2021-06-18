@@ -28,7 +28,7 @@ Supported Value | Description
 ## `<resource>`
 Property | Description
 ---|---
-`type` | Specifies where the resource type of the files to be deployed, eg: jar, war, ear, lib, static, startup.
+`type` | Specifies where the resource type of the files to be deployed, valid values are: jar, war, ear, lib, static, startup, zip and script.
 `directory` | Specifies where the resources are stored.
 `targetPath` | Specifies the target path where the resources will be deployed to.
 `includes` | A list of patterns to include, e.g. `**/*.war`.
