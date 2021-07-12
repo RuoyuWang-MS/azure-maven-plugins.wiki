@@ -3,11 +3,8 @@
 - Configuration:
     Common configurations of all Maven Plugins for Azure can be found [here](../docs/common-configuration.md).    
 
-    > Using v2 schema is recommended. Please click [here](v1-schema.md) if you want to find more details about v1 schema (deprecated).
-
     Property | Required | Description | Version
     ---|---|---|---
-    `<schemaVersion>` | false | Specify the version of the configuration schema. Supported values are: `v1`, `v2`. | 1.5.2
     `<resourceGroup>` | true | Azure Resource Group for your Web App. | 0.1.0+
     `<appName>` | true | The name of your Web App. | 0.1.0+
     [`<region>`](#region) | false | Specifies the region where your Web App will be hosted; the default value is **westeurope**. All valid regions at [Supported Regions](#region) section. | 0.1.0+
