@@ -14,7 +14,7 @@ The most convenient way to configure proxy is to configure system proxy, if you 
 
 ![image](https://user-images.githubusercontent.com/17075863/105955340-14d65200-60b1-11eb-829d-dd214f744ad1.png)
 
-> Note: Only gradle plugins require you to add command argument:`-Djava.net.useSystemProxies=true`
+> Note: Only gradle plugins require you to add command argument:`-Dhttps.proxyHost=192.168.1.100 -Dhttps.proxyPort=8081`
 
 ### Java Command Line Arguments
 
