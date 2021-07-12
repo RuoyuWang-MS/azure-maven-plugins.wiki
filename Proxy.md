@@ -10,7 +10,7 @@ The most convenient way to configure proxy is to configure system proxy, if you 
 1. Press `#` to show startup menu, type `settings` and click on the system settings button.
 2. In System Settings page, search `proxy` and click the 'Proxy settings' button.
 3. Input the proper host name and port and click the `save` button.
-4. Execute the maven or gradle tasks by adding maven gradle command-line argument:`-Djava.net.useSystemProxies=true`.    
+4. Execute the maven or gradle tasks by adding maven gradle command-line argument:`-Dhttps.proxyHost=192.168.1.100 -Dhttps.proxyPort=8081`.    
 
 ![image](https://user-images.githubusercontent.com/17075863/105955340-14d65200-60b1-11eb-829d-dd214f744ad1.png)
 
