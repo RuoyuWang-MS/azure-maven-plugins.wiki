@@ -25,6 +25,7 @@ Execute your maven commands with proxy arguments, eg:`-Dhttps.proxyHost=192.168.
 Example:
 
 ```cmd
+mvn azure-webapp:deploy -Dhttps.proxyHost=192.168.1.102 -Dhttps.proxyPort=8080
 mvn azure-webapp:deploy -Dhttps.proxyHost=192.168.1.102 -Dhttps.proxyPort=8081 -Dhttps.proxyUser=user -Dhttps.proxyPassword=pass
 ```
 
