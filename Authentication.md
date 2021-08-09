@@ -56,7 +56,7 @@ azurefunctions {
 ```
 > You need to update the plugin to recent versions to get full support of all auth types.
 
-### AuthType
+### Type
 You can specify which authentication method to use with `<type>` in `<auth>` configuration, the default value is **auto**, and here are all valid values:
 - service_principal
     * Will use credential specified in plugin configuration or Maven settings.xml, this is also the first priority authentication method in `auto`
