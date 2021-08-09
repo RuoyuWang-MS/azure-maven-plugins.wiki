@@ -16,6 +16,8 @@ The most convenient way to configure proxy is to configure system proxy, if you 
 
 > Note: Gradle plugins require you to add command argument:`-Djava.net.useSystemProxies=true --no-daemon` to use system proxy
 
+> Note: System proxy doesn't support proxy with credentials, see https://superuser.com/questions/979727/windows-10-set-up-a-os-level-proxy-with-authentication
+
 ### Java Command Line Arguments
 
 Execute your maven commands with proxy arguments, eg:`-Dhttps.proxyHost=192.168.1.100 -Dhttps.proxyPort=8080 <-Dhttps.proxyUser=user -Dhttps.proxyPassword=pass>`, please replace the host and port with your proxy. You can refer [here](https://docs.oracle.com/javase/8/docs/technotes/guides/net/proxies.html) for more details.
