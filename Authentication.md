@@ -79,9 +79,6 @@ You can specify which authentication method to use with `<type>` in `<auth>` con
 
 > If you need to connect to non-global azure cloud, you need to set the `<environment>` explicitly in \<auth\> selection for service_principal, managed_identity, oauth2, device_code methods.
 
-
-> Note: for older version of azure maven plugins(azure webapp maven plugin(before 1.13.0) and azure functions maven plugin(before 1.11.0) and azure spring cloud plugin(before 1.5.0), the \<auth>\<type> might not work, you need to use \<authType> to replace the whole <auth> configuration
-
 ### Service Principles in plugin configuration
 Follow the instructions in [Create the service principal](https://docs.microsoft.com/cli/azure/create-an-azure-service-principal-azure-cli#create-the-service-principal) to create a service principal which will be used to authenticate with Azure.
 
