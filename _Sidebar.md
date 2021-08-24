@@ -28,7 +28,6 @@
         - [Config](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Spring-Cloud:-Config)
         - [Deploy](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Spring-Cloud:-Deploy)
     - [Configuration Details](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Spring-Cloud:-Configuration-Details)
-
 - Using in CI/CD
     - [Azure DevOps](https://github.com/microsoft/azure-maven-plugins/wiki/CI-CD:-Azure-DevOps)
     - [GitHub Actions](https://github.com/microsoft/azure-maven-plugins/wiki/CI-CD:-GitHub-Actions)
