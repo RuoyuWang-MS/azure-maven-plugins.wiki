@@ -7,6 +7,7 @@ Property | Required | Description | Version
 `<auth>`| false | Specifies auth configuration. For more infos, please refer [here](https://github.com/microsoft/azure-maven-plugins/wiki/Authentication#authentication)  | WebApp:0.1.0  <br/>  Function:0.1.0
 `<region>`| false | Specifies location. To get the full list of you account, you can try to run `az account list-locations`.  | WebApp:0.1.0  <br/>  Function:0.1.0
 `<pricingTier>`| false | Specifies the pricing tier. It is specific to your service types, for example: `P1v2` for Azure Webapp and `Consumption` for Azure Functions.  | WebApp:0.1.0  <br/>  Function:0.1.0
+`<appSettings>` | false | Specifies the application settings for your azure resources,  example: `<property><name>foo</name><value>bar</value></property>`| WebApp:0.1.4  <br/>  Function:0.1.0
 `<httpProxyHost>`| false | *Deprecated*, see this [Doc](https://github.com/microsoft/azure-maven-plugins/wiki/Proxy)
 `<httpProxyPort>`| false | *Deprecated*, see this [Doc](https://github.com/microsoft/azure-maven-plugins/wiki/Proxy)
 `<skip>` | false | Specifies whether to skip execution. Default value is **false**.| WebApp:0.1.4  <br/>  Function:0.1.0
