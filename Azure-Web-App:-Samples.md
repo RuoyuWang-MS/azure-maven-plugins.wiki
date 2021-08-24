@@ -29,7 +29,7 @@ The following configuration is applicable for below scenario:
             <plugin>
                <groupId>com.microsoft.azure</groupId>
                <artifactId>azure-webapp-maven-plugin</artifactId>
-               <version>1.12.0</version>
+               <version>2.1.0</version>
                <configuration>
                   <!-- Reference <serverId> in Maven's settings.xml to authenticate with Azure -->
                   <auth>
@@ -99,7 +99,7 @@ The following configuration is applicable for below scenario:
             <plugin>
                <groupId>com.microsoft.azure</groupId>
                <artifactId>azure-webapp-maven-plugin</artifactId>
-               <version>1.12.0</version>
+               <version>2.1.0</version>
                <configuration>
                   <!-- Reference <serverId> in Maven's settings.xml to authenticate with Azure -->
                   <auth>
@@ -157,7 +157,7 @@ The following configuration is applicable for below scenario:
             <plugin>
                <groupId>com.microsoft.azure</groupId>
                <artifactId>azure-webapp-maven-plugin</artifactId>
-               <version>1.12.0</version>
+               <version>2.1.0</version>
                <configuration>
                   <!-- Reference <serverId> in Maven's settings.xml to authenticate with Azure -->
                   <auth>
@@ -211,7 +211,7 @@ The following configuration is applicable for below scenario:
             <plugin>
                <groupId>com.microsoft.azure</groupId>
                <artifactId>azure-webapp-maven-plugin</artifactId>
-               <version>1.12.0</version>
+               <version>2.1.0</version>
                <configuration>
                   <!-- Reference "azure-auth" from Maven's settings.xml to authenticate with Azure -->
                   <auth>
@@ -256,7 +256,7 @@ The following configuration is applicable for below scenario:
             <plugin>
                <groupId>com.microsoft.azure</groupId>
                <artifactId>azure-webapp-maven-plugin</artifactId>
-               <version>1.12.0</version>
+               <version>2.1.0</version>
                <configuration>
 
                   <!-- Web App information -->
@@ -309,7 +309,7 @@ The following configuration is applicable for below scenario:
             <plugin>
                 <groupId>com.microsoft.azure</groupId>
                 <artifactId>azure-webapp-maven-plugin</artifactId>
-                <version>1.12.0</version>
+                <version>2.1.0</version>
                 <configuration>
                      <auth>
                         <client>xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx</client>
