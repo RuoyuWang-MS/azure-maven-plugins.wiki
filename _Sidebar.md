@@ -28,11 +28,7 @@
         - [Config](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Spring-Cloud:-Config)
         - [Deploy](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Spring-Cloud:-Deploy)
     - [Configuration Details](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Spring-Cloud:-Configuration-Details)
-- [Maven Plugin for Azure](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Maven-Plugin)
-    - Goals
-        - [Login](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Maven-Plugin:-Login)
-        - [Logout](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Maven-Plugin:-Logout)
-        - [Select-Subscription](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Maven-Plugin:-Select-Subscription)
+
 - Using in CI/CD
     - [Azure DevOps](https://github.com/microsoft/azure-maven-plugins/wiki/CI-CD:-Azure-DevOps)
     - [GitHub Actions](https://github.com/microsoft/azure-maven-plugins/wiki/CI-CD:-GitHub-Actions)
