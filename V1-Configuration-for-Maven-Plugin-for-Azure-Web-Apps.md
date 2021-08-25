@@ -1,0 +1,1 @@
+V1 Configuration for Maven Plugin for Azure Web Apps has been deprecated, please refer [here](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Web-App:-Configuration-Details) for latest configuration.
