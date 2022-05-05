@@ -1,4 +1,4 @@
-[![Maven Central](https://img.shields.io/maven-central/v/com.microsoft.azure/azure-spring-app-maven-plugin.svg)](http://search.maven.org/#search%7Cga%7C1%7Cg%3A%22com.microsoft.azure%22%20AND%20a%3A%22azure-spring-cloud-app-plugin%22)
+[![Maven Central](https://img.shields.io/maven-central/v/com.microsoft.azure/azure-spring-apps-maven-plugin.svg)](http://search.maven.org/#search%7Cga%7C1%7Cg%3A%22com.microsoft.azure%22%20AND%20a%3A%22azure-spring-cloud-apps-plugin%22)
 ```xml
 <plugin>
     <groupId>com.microsoft.azure</groupId>
