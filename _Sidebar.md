@@ -21,7 +21,7 @@
         - [Run](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Functions:-Run)
         - [Deploy](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Functions:-Deploy)
     - [Configuration Details](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Functions:-Configuration-Details)
-- [Maven Plugin for Azure Spring Cloud](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Spring-Apps)
+- [Maven Plugin for Azure Spring Apps](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Spring-Apps)
     - Quickstarts
         - [Piggy Metrics](https://docs.microsoft.com/en-us/azure/spring-cloud/spring-cloud-quickstart-launch-app-maven)
     - Goals
