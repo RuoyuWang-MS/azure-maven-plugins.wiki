@@ -5,4 +5,4 @@ Here you can learn how to deploy your Maven projects to various Azure platforms 
 - [Azure Functions](https://docs.microsoft.com/en-us/azure/azure-functions/)
   - [Maven Plugin for Azure Functions](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Functions)
 - [Azure Spring Cloud](https://docs.microsoft.com/en-us/azure/spring-cloud/)
-  - [Maven Plugin for Azure Spring Cloud](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Spring-Cloud)
+  - [Maven Plugin for Azure Spring Apps](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Spring-Apps)
