@@ -33,7 +33,7 @@ All the settings will be validated before writing to the `pom.xml`, you should g
     
 
  > Note:  <br> The *advanced* mode will not be support at parent folder.
- >        <br> All the changes will be save to each child *pom.xml* files once you select *yes* in last step(by default is **yes**). The parent *pom.xml* will be updated in **azure-spring-cloud** plugin with no **configuration**.
+ >        <br> All the changes will be save to each child *pom.xml* files once you select *yes* in last step(by default is **yes**). The parent *pom.xml* will be updated in **azure-spring-apps** plugin with no **configuration**.
  >        <br> If you run this goal on a partially configured folder(some of the projects have **\<configuration>** section and some of the projects don't), the projects with  **\<configuration>** section will not be selectable and thus cannot be reconfigured.
  >        <br> The properties not asked in the steps will be filled with default values.
  >        <br> This goal will do nothing if all the projects are already configured.
