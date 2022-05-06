@@ -27,7 +27,7 @@
     - Goals
         - [Config](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Spring-Apps:-Config)
         - [Deploy](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Spring-Apps:-Deploy)
-    - [Configuration Details](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Spring-Cloud:-Configuration-Details)
+    - [Configuration Details](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Spring-Apps:-Configuration-Details)
 - Using in CI/CD
     - [Azure DevOps](https://github.com/microsoft/azure-maven-plugins/wiki/CI-CD:-Azure-DevOps)
     - [GitHub Actions](https://github.com/microsoft/azure-maven-plugins/wiki/CI-CD:-GitHub-Actions)
