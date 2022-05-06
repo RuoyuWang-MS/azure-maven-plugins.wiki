@@ -26,7 +26,7 @@
         - [Piggy Metrics](https://docs.microsoft.com/en-us/azure/spring-cloud/spring-cloud-quickstart-launch-app-maven)
     - Goals
         - [Config](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Spring-Apps:-Config)
-        - [Deploy](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Spring-Cloud:-Deploy)
+        - [Deploy](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Spring-Apps:-Deploy)
     - [Configuration Details](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Spring-Cloud:-Configuration-Details)
 - Using in CI/CD
     - [Azure DevOps](https://github.com/microsoft/azure-maven-plugins/wiki/CI-CD:-Azure-DevOps)
