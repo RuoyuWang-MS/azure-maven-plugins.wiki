@@ -11,7 +11,7 @@
 
 Tool | Required Version
 ---|---
-JDK | 1.8
+JDK | 1.8 and above
 Maven | 3.0 and above
 [.Net Core SDK](https://www.microsoft.com/net/core) | Latest version
 [Azure Functions Core Tools](https://www.npmjs.com/package/azure-functions-core-tools) | 2.0 and above
