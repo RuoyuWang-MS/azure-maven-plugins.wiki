@@ -142,6 +142,18 @@ in *pom.xml*, the server id is referenced in *serverId*(please be aware that the
 > Note:  <br>If you specify both `<serverId>` and other configurations like `<client>` and `<tenant>` in last chapter,  only `<serverId>` will be used, you may be shown an error if you specified a wrong serverId.
 >        <br>In `pom.xml`, you can not use maven encrypted values.
 
+### Managed Identity
+* Nothing needs to config in `pom.xml` if there is only one managed identity associated to the Azure hosting resource.
+* Specify which user assigned identity by client if there are multiple identities associated.
+```
+<configuration>
+  <auth>
+    <type>managed_identity</type>
+    <client>xxxxxxxxxxxxxxxxxxxxx</client>
+  </auth>
+</configuration>
+```
+![image](https://user-images.githubusercontent.com/69189193/177236109-86e82efa-01cf-40fd-820a-f7f11a321b0d.png)
 
 ### Azure CLI
 Install the Azure CLI 2.0 by following the instructions in the [Install Azure CLI 2.0](https://docs.microsoft.com/cli/azure/install-azure-cli) article.
