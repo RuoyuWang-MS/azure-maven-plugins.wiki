@@ -5,7 +5,7 @@ All the Azure Maven/Gradle plugins share the same authentication logic. You can 
 
 1. [Service Principles in plugin configuration](#service-principles-in-plugin-configuration)
 1. [Service Principles in settings.xml](#service-principles-in-settingsxml) (for Maven use only)
-1. [Managed Identity(will be supported in future releases)](#managed-identity) (for Azure hosting compute resource only)
+1. [Managed Identity](#managed-identity) (since `azure-webapp-maven-plugin:2.6.0`, `azure-functions-maven-plugin:1.19.0`, `azure-spring-apps-maven-plugin:.1.12.0`, for Azure hosting compute resource only)
 1. [Azure CLI](#azure-cli) (Recommended for developer)
 1. [VSCode will be supported soon](#vscode)
 1. [Visual Studio will be supported in future releases](#visual-studio)
