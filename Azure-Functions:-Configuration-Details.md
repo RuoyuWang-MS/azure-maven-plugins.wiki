@@ -5,7 +5,7 @@ Property | Required | Description
 `<resourceGroup>` | true | Specifies the Azure Resource Group for your Azure Functions.
 `<appName>` | true | Specifies the name of your Azure Functions.
 `<region>`* | false | Specifies the region where your Azure Functions will be hosted; default value is **westus**. All valid regions are at [Supported Regions](#supported-regions) section.
-`<runtime>` | false |The runtime environment configuration, default runtime is **windows**. Details could be found in [Runtime](#runtime) section.
+`<runtime>` | false |The runtime environment configuration, default runtime is **windows**. Details could be found in [runtime](#supported-runtime) section.
 `<pricingTier>`* | false | Specifies the pricing tier for your Azure Functions; default value is **Consumption**. All valid pricing tiers are at [Supported Pricing Tiers](#supported-pricing-tiers) section.
 `<appServicePlanResourceGroup>` | false | Specifies the resource group of the existing App Service Plan when you do not want to create a new one. If this setting is not specified, the plugin will use the value defined in `<resourceGroup>`.
 `<appServicePlanName>` | false | Specifies the name of the existing App Service Plan when you do not want to create a new one.
@@ -67,12 +67,18 @@ Read more at [Azure App Service Plan Pricing](https://azure.microsoft.com/en-us/
   - `EP3`
 
 ### Supported Runtime
-Supported <os> values are Linux, Windows and Docker.
+Supported `<os>` values are Linux, Windows and Docker.
+
+For windows/linux function, please set runtime java version with `<javaVersion>`, supported values are `8`, `11` and `17`
 ```
 <runtime>
     <os>windows</os>
+    <javaVersion>8</javaVersion>
 </runtime>
 ```
+
+> Note: If the `<javaVersion>` is not configured, `Java 8` will be used by default
+
 
 For docker runtime function, please please set the following parameters
 ```
