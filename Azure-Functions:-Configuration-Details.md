@@ -18,6 +18,9 @@ Property | Required | Description
 `<appInsightsInstance>` | false | Specifies the name of application insights which will bind to your function app, must be in the same resource group with function app.
 `<disableAppInsights>` | false | Specifies whether to disable application insights for your function app, default value is **false**.
 `<deploymentSlot>` | false | Specifies deployment slot name and its configuration source when create or update deployment slots, refers [DeploymentSlot](#deployment-slot) for details
+`<hostJson>` | false | Path for host json file, default to be `host.json` in project root
+`<localSettingsJson>` | false | Path for func local settings file, default to be `local.settings.json` in project root
+`<funcPort>` | false | Config port for function local host, default to be `7071`
 
 >*: This setting will be used to create a new Azure Functions if specified Azure Functions does not exist; if target Azure Functions already exists, this setting will be ignored.
 ### Supported Regions
