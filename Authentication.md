@@ -188,7 +188,15 @@ Install the [Visual Studio](https://docs.microsoft.com/en-us/visualstudio/instal
 If you are not in azure environment(cloud shell, managed identity), and you have no above tools installed, and you have a browser, you can use this auth type, it will open the browser for the login page, you can then continue the sign-in process through the web page.
 
 ## Device Code
-If you are not in azure environment(cloud shell, managed identity), and you have no above tools installed, and you don't have a browser installed, you can use this auth type, it will open the browser for the login page, you can then continue the sign-in process through the web page.
+If you are not in azure environment(cloud shell, managed identity), and you have no above tools installed, and you don't have a browser installed, you can use this auth type, it will open the browser for the login page, you can then continue the sign-in process through the web page. you can configure to use `Device Code` credential explicitly with following configuration:
+```xml
+<configuration>
+    <auth>
+        <type>device_code</type>
+        <tenant>${tenantId}</tenant> <!-- optional -->
+    </auth>
+</configuration>
+```
 
 ### Maven Plugin for Azure Account
 This method use `azure:login` maven goal from azure-maven-plugin(you can get login azure through mvn command `mvn com.microsoft.azure:azure-maven-plugin:0.2.0:login`). Check [here](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Maven-Plugin) for details.
