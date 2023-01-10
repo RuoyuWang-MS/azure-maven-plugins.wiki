@@ -200,7 +200,7 @@ If you are not in azure environment(cloud shell, managed identity), and you have
 ```
 
 ## Device Code
-If you are not in azure environment(cloud shell, managed identity), and you have no above tools installed, and you don't have a browser installed, you can use this auth type, it will open the browser for the login page, you can then continue the sign-in process through the web page. you can configure to use `Device Code` credential explicitly with following configuration:
+If you are not in azure environment(cloud shell, managed identity), and you have no above tools installed, and the shell in which you are invoking `mvn` can invoke a browser, you can use this auth type, it will open the browser for the login page, you can then continue the sign-in process through the web page. you can configure to use `Device Code` credential explicitly with following configuration:
 ```xml
 <configuration>
     <auth>
