@@ -186,6 +186,14 @@ Install the [Visual Studio](https://docs.microsoft.com/en-us/visualstudio/instal
 
 ## OAuth2
 If you are not in azure environment(cloud shell, managed identity), and you have no above tools installed, and you have a browser, you can use this auth type, it will open the browser for the login page, you can then continue the sign-in process through the web page.
+```xml
+<configuration>
+    <auth>
+        <type>oauth2</type>
+        <tenant>${tenantId}</tenant> <!-- optional -->
+    </auth>
+</configuration>
+```
 
 ## Device Code
 If you are not in azure environment(cloud shell, managed identity), and you have no above tools installed, and you don't have a browser installed, you can use this auth type, it will open the browser for the login page, you can then continue the sign-in process through the web page. you can configure to use `Device Code` credential explicitly with following configuration:
