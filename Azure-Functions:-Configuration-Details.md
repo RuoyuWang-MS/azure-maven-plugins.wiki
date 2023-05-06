@@ -21,6 +21,10 @@ Property | Required | Description
 `<hostJson>` | false | Path for host json file, default to be `host.json` in project root
 `<localSettingsJson>` | false | Path for func local settings file, default to be `local.settings.json` in project root
 `<funcPort>` | false | Config port for function local host, default to be `7071`
+`<artifactPath>` | false | Path for the artifact to package and deploy, by default maven plugin will use artifact build by maven
+`<skipCopyDependencies>` | false | Boolean flag to control whether to skip copy dependencies to staging directory, please set this to `true` if you use your own fat jar with `<artifactPath>`, default value is **false**
+`<buildJarWithDependencies>` | false | (Preview) Boolean flag to control whether to build fat jar during `azure-functions:package`, default value is **false**, refers [Fat Jar](#fat-jar) for details
+
 
 >*: This setting will be used to create a new Azure Functions if specified Azure Functions does not exist; if target Azure Functions already exists, this setting will be ignored.
 ### Supported Regions
@@ -137,4 +141,42 @@ Property | Required | Description
     <name>demo-slot</name>
     <configurationSource>parent</configurationSource>
 </deploymentSlot>
+```
+
+### Fat Jar
+
+Functions maven plugin will use artifact build by maven compiler plugin for local run and deployment by default, and dependencies will be copied to `lib` folder of staging directory, however, this may affect the performance of function host cold start. To resolve this issue, you may use artifact with dependencies (fat jar), and functions maven plugin could help you build fat jar with `<buildJarWithDependencies>` set to `true`.
+
+To build fat jar, we will call `maven-shade-plugin` with following configuration, you may also provide your own fat jar with `<artifactPath>`, in this case, please set `<skipCopyDependencies>` to `true` as well.
+```xml
+<plugin>
+	<groupId>org.apache.maven.plugins</groupId>
+	<artifactId>maven-shade-plugin</artifactId>
+	<version>2.3</version>
+	<executions>
+		<execution>
+			<phase>package</phase>
+			<goals>
+				<goal>shade</goal>
+			</goals>
+			<configuration>
+				<filters>
+					<filter>
+						<artifact>*:*</artifact>
+						<excludes>
+							<exclude>META-INF/*.SF</exclude>
+							<exclude>META-INF/*.DSA</exclude>
+							<exclude>META-INF/*.RSA</exclude>
+						</excludes>
+					</filter>
+				</filters>
+				<transformers>
+					<transformer implementation="org.apache.maven.plugins.shade.resource.ServicesResourceTransformer"/>
+					<transformer implementation="org.apache.maven.plugins.shade.resource.ApacheLicenseResourceTransformer"/>
+					<transformer implementation="org.apache.maven.plugins.shade.resource.ApacheNoticeResourceTransformer"/>
+				</transformers>
+			</configuration>
+		</execution>
+	</executions>
+</plugin>
 ```
