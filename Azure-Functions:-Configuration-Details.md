@@ -152,7 +152,7 @@ To build fat jar, we will call `maven-shade-plugin` with following configuration
 <plugin>
 	<groupId>org.apache.maven.plugins</groupId>
 	<artifactId>maven-shade-plugin</artifactId>
-	<version>2.3</version>
+	<version>3.4.1</version>
 	<executions>
 		<execution>
 			<phase>package</phase>
