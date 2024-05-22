@@ -25,7 +25,12 @@ Property | Required | Description
 `<artifactPath>` | false | Path for the artifact to package and deploy, by default maven plugin will use artifact build by maven
 `<skipCopyDependencies>` | false | Boolean flag to control whether to skip copy dependencies to staging directory, please set this to `true` if you use your own fat jar with `<artifactPath>`, default value is **false**
 `<buildJarWithDependencies>` | false | (Preview) Boolean flag to control whether to build fat jar during `azure-functions:package`, default value is **false**, refers [Fat Jar](#fat-jar) for details
-
+`<instanceMemory>` | false | (Flex Consumption Only) Set the amount of memory allocated to each instance of the function app in MB. CPU and network bandwidth are allocated proportionally. Values must be one of `512`, `2048`, `4096` and default value is **2048**
+`<maximumInstances>` | false | (Flex Consumption Only) The maximum number of instances for the function app. Value must be in range [40, 1000] and default value is **100**
+`<deploymentStorageAccount>` | false | (Flex Consumption Only) The storage account which is used to store deployment artifacts. If not specified, will use account defined with <storageAccountName> for deployment
+`<deploymentStorageResourceGroup>` | false | (Flex Consumption Only) The resource group of the storage account which is used to store deployment artifacts.
+`<deploymentStorageContainer>` | false | (Flex Consumption Only) The container in the storage account which is used to store deployment artifacts.
+`<storageAuthenticationMethod>` | false | (Flex Consumption Only) The authentication method to access the storage account for deployment. Available options: `SystemAssignedIdentity`, `UserAssignedIdentity`, `StorageAccountConnectionString`.
 
 >*: This setting will be used to create a new Azure Functions if specified Azure Functions does not exist; if target Azure Functions already exists, this setting will be ignored.
 ### Supported Regions
