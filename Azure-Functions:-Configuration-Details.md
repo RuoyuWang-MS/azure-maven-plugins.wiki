@@ -31,6 +31,10 @@ Property | Required | Description
 `<deploymentStorageResourceGroup>` | false | (Flex Consumption Only) The resource group of the storage account which is used to store deployment artifacts.
 `<deploymentStorageContainer>` | false | (Flex Consumption Only) The container in the storage account which is used to store deployment artifacts.
 `<storageAuthenticationMethod>` | false | (Flex Consumption Only) The authentication method to access the storage account for deployment. Available options: `SystemAssignedIdentity`, `UserAssignedIdentity`, `StorageAccountConnectionString`.
+`<userAssignedIdentityResourceId>` | false | (Flex Consumption Only) Set the resource ID of the identity, required for `UserAssignedIdentity` authentication. 
+`<storageAccountConnectionString>` | false | (Flex Consumption Only) Set the name of the app setting that has the storage account connection string, used when use `StorageAccountConnectionString` authentication.
+`<alwaysReadyInstances>` | false | (Flex Consumption Only) Always ready instances config for flex consumption function app, in the form of name-value pairs.
+`<httpInstanceConcurrency>` | false | (Flex Consumption Only) Concurrency for http triggers.
 
 >*: This setting will be used to create a new Azure Functions if specified Azure Functions does not exist; if target Azure Functions already exists, this setting will be ignored.
 ### Supported Regions
