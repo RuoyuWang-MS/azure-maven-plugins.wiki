@@ -26,7 +26,7 @@ Property | Required | Description
 `<skipCopyDependencies>` | false | Boolean flag to control whether to skip copy dependencies to staging directory, please set this to `true` if you use your own fat jar with `<artifactPath>`, default value is **false**
 `<buildJarWithDependencies>` | false | (Preview) Boolean flag to control whether to build fat jar during `azure-functions:package`, default value is **false**, refers [Fat Jar](#fat-jar) for details
 
-Properties for Azure Container Apps hosting of Azure Functions
+#### Properties for Azure Container Apps hosting of Azure Functions
 Property | Required | Description
 ---|---|---
 `<environment>` | false |The azure container apps environment to hold function app, in this case, function runtime could only be docker, please refer [runtime](#supported-runtime) for details. If this is not configured, toolkit will run the function app with app service plan.
@@ -34,7 +34,7 @@ Property | Required | Description
 `<cpu>` | false | The CPU in cores of the container host function app. e.g 0.75. 
 `<memory>` | false | The memory size of the container host function app. e.g. 1.0Gi. Only works for container host function app
 
-Properties for Flex Consumption Function App
+#### Properties for Flex Consumption Function App
 Property | Required | Description
 ---|---|---
 `<instanceMemory>` | false | Set the amount of memory allocated to each instance of the function app in MB. CPU and network bandwidth are allocated proportionally. Values must be one of `512`, `2048`, `4096` and default value is **2048**
