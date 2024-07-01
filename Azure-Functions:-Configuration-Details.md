@@ -1,3 +1,4 @@
+### Properties
 This Maven Plugin supports the following configuration properties:
 
 Property | Required | Description
@@ -5,8 +6,7 @@ Property | Required | Description
 `<resourceGroup>` | true | Specifies the Azure Resource Group for your Azure Functions.
 `<appName>` | true | Specifies the name of your Azure Functions.
 `<region>`* | false | Specifies the region where your Azure Functions will be hosted; default value is **westus**. All valid regions are at [Supported Regions](#supported-regions) section.
-`<runtime>` | false |The runtime environment configuration, default runtime is **windows**. Details could be found in [runtime](#supported-runtime) section.
-`<environment>` | false |The azure container apps environment to hold function app, in this case, function runtime could only be docker, please refer [runtime](#supported-runtime) for details. If this is not configured, toolkit will run the function app with app service plan. 
+`<runtime>` | false |The runtime environment configuration, default runtime is **windows**. Details could be found in [runtime](#supported-runtime) section. 
 `<pricingTier>`* | false | Specifies the pricing tier for your Azure Functions; default value is **Consumption**. All valid pricing tiers are at [Supported Pricing Tiers](#supported-pricing-tiers) section.
 `<appServicePlanResourceGroup>` | false | Specifies the resource group of the existing App Service Plan when you do not want to create a new one. If this setting is not specified, the plugin will use the value defined in `<resourceGroup>`.
 `<appServicePlanName>` | false | Specifies the name of the existing App Service Plan when you do not want to create a new one.
@@ -25,16 +25,28 @@ Property | Required | Description
 `<artifactPath>` | false | Path for the artifact to package and deploy, by default maven plugin will use artifact build by maven
 `<skipCopyDependencies>` | false | Boolean flag to control whether to skip copy dependencies to staging directory, please set this to `true` if you use your own fat jar with `<artifactPath>`, default value is **false**
 `<buildJarWithDependencies>` | false | (Preview) Boolean flag to control whether to build fat jar during `azure-functions:package`, default value is **false**, refers [Fat Jar](#fat-jar) for details
-`<instanceMemory>` | false | (Flex Consumption Only) Set the amount of memory allocated to each instance of the function app in MB. CPU and network bandwidth are allocated proportionally. Values must be one of `512`, `2048`, `4096` and default value is **2048**
-`<maximumInstances>` | false | (Flex Consumption Only) The maximum number of instances for the function app. Value must be in range [40, 1000] and default value is **100**
-`<deploymentStorageAccount>` | false | (Flex Consumption Only) The storage account which is used to store deployment artifacts. If not specified, will use account defined with <storageAccountName> for deployment
-`<deploymentStorageResourceGroup>` | false | (Flex Consumption Only) The resource group of the storage account which is used to store deployment artifacts.
-`<deploymentStorageContainer>` | false | (Flex Consumption Only) The container in the storage account which is used to store deployment artifacts.
-`<storageAuthenticationMethod>` | false | (Flex Consumption Only) The authentication method to access the storage account for deployment. Available options: `SystemAssignedIdentity`, `UserAssignedIdentity`, `StorageAccountConnectionString`.
-`<userAssignedIdentityResourceId>` | false | (Flex Consumption Only) Set the resource ID of the identity, required for `UserAssignedIdentity` authentication. 
-`<storageAccountConnectionString>` | false | (Flex Consumption Only) Set the name of the app setting that has the storage account connection string, used when use `StorageAccountConnectionString` authentication.
-`<alwaysReadyInstances>` | false | (Flex Consumption Only) Always ready instances config for flex consumption function app, in the form of name-value pairs.
-`<httpInstanceConcurrency>` | false | (Flex Consumption Only) Concurrency for http triggers.
+
+Properties for Azure Container Apps hosting of Azure Functions
+Property | Required | Description
+---|---|---
+`<environment>` | false |The azure container apps environment to hold function app, in this case, function runtime could only be docker, please refer [runtime](#supported-runtime) for details. If this is not configured, toolkit will run the function app with app service plan.
+`<workloadProfileName>` | false | The workload profile name to run the function app on, default value is `Consumption`
+`<cpu>` | false | The CPU in cores of the container host function app. e.g 0.75. 
+`<memory>` | false | The memory size of the container host function app. e.g. 1.0Gi. Only works for container host function app
+
+Properties for Flex Consumption Function App
+Property | Required | Description
+---|---|---
+`<instanceMemory>` | false | Set the amount of memory allocated to each instance of the function app in MB. CPU and network bandwidth are allocated proportionally. Values must be one of `512`, `2048`, `4096` and default value is **2048**
+`<maximumInstances>` | false | The maximum number of instances for the function app. Value must be in range [40, 1000] and default value is **100**
+`<deploymentStorageAccount>` | false | The storage account which is used to store deployment artifacts. If not specified, will use account defined with <storageAccountName> for deployment
+`<deploymentStorageResourceGroup>` | false | The resource group of the storage account which is used to store deployment artifacts.
+`<deploymentStorageContainer>` | false | The container in the storage account which is used to store deployment artifacts.
+`<storageAuthenticationMethod>` | false | The authentication method to access the storage account for deployment. Available options: `SystemAssignedIdentity`, `UserAssignedIdentity`, `StorageAccountConnectionString`.
+`<userAssignedIdentityResourceId>` | false | Set the resource ID of the identity, required for `UserAssignedIdentity` authentication. 
+`<storageAccountConnectionString>` | false | Set the name of the app setting that has the storage account connection string, used when use `StorageAccountConnectionString` authentication.
+`<alwaysReadyInstances>` | false | Always ready instances config for flex consumption function app, in the form of name-value pairs.
+`<httpInstanceConcurrency>` | false | Concurrency for http triggers.
 
 >*: This setting will be used to create a new Azure Functions if specified Azure Functions does not exist; if target Azure Functions already exists, this setting will be ignored.
 ### Supported Regions
