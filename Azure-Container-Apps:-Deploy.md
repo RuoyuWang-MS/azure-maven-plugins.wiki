@@ -9,8 +9,8 @@
     `<region>` | false | Specifies the region where your Container App will be hosted| 0.1.0+
     `<appEnvironment>` | true | The name of your Container App Environment. | 0.1.0+
     `<appName>` | true | The name of your Container App. | 0.1.0+
-    `<registry>` | false | The the container resigry used to store the image. If not specified, will create one in your resource group | 0.1.0+
-    `<containers>` | true | The container configuration of your Container App. | 0.1.0+
+    `<registry>` | false | The the azure container resigry used to store the image. If not specified, will create one in your resource group | 0.1.0+
+    `<containers>` | true | The containers configuration of your Container App. | 0.1.0+
     `<ingress>` | false | The ingress type of your Container App. | 0.1.0+
     `<scale> `| false | The scale configuration of your Container App. | 0.1.0+
 
@@ -24,7 +24,7 @@
       ...    
       <containers>
         <container>
-          <type>Image</type>
+          <type>image</type>
           <image>ruoyutest.azurecr.io/jib/hello</image>
 		  <resources>
 		    <cpu>0.5</cpu>
@@ -37,14 +37,14 @@
     ```
 
     Option2: Artifact <br/>
-    The plugin will generate dockerfile for your project if not dockerfile detected, build the specified artifact to image by ACR task and deploy the image to your Container App. 
+    The plugin will generate dockerfile for your project if not dockerfile detected, build the specified artifact/jar to image by ACR task and deploy the image to your Container App. 
 
     ```xml
     <configuration>
       ...
       <containers>
         <container>
-          <type>Jar</type>
+          <type>artifact</type>
           <directory>${project.basedir}/target/hello.jar</directory>
           <env>JAVA_TOOL_OPTIONS="-Xms256M -Xmx256M"</env>
         </container>
