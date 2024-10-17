@@ -32,7 +32,7 @@
     - Quickstarts
         - [Hello World](https://learn.microsoft.com/en-us/azure/container-apps/get-started?tabs=bash)
     - Goals
-        - [Deploy](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Container-Apps:-Deploy)
+        - [Deploy](https://github.com/RuoyuWang-MS/azure-maven-plugins/wiki/Azure-Container-Apps:-Deploy)
 - Using in CI/CD
     - [Azure DevOps](https://github.com/microsoft/azure-maven-plugins/wiki/CI-CD:-Azure-DevOps)
     - [GitHub Actions](https://github.com/microsoft/azure-maven-plugins/wiki/CI-CD:-GitHub-Actions)
